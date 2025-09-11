@@ -500,7 +500,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 11
   m_Type: 1
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7484276, g: 0.6848818, b: 0.6848818, a: 1}
   m_Intensity: 2
   m_Range: 10
   m_SpotAngle: 30
@@ -1210,6 +1210,7 @@ MonoBehaviour:
   layerMaskToIgnore:
     serializedVersion: 2
     m_Bits: 256
+  _timer: 0
   timeUntilEnemyShoots: 4
 --- !u!65 &1707681371
 BoxCollider:

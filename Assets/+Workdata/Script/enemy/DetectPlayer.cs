@@ -15,7 +15,7 @@ public class DetectPlayer : MonoBehaviour
     private bool _isShooting;
     
     private bool _timerCoroutine;
-    private float _timer;
+    [SerializeField] private float _timer;
     [SerializeField] private float timeUntilEnemyShoots;
     void Awake()
     {
