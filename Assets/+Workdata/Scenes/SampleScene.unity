@@ -1210,6 +1210,7 @@ MonoBehaviour:
   layerMaskToIgnore:
     serializedVersion: 2
     m_Bits: 256
+  timeUntilEnemyShoots: 4
 --- !u!65 &1707681371
 BoxCollider:
   m_ObjectHideFlags: 0

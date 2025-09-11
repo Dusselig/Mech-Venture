@@ -15,11 +15,13 @@ public class DetectPlayer : MonoBehaviour
     private bool _isShooting;
     
     private bool _timerCoroutine;
-    [SerializeField]private float _timer;
+    private float _timer;
+    [SerializeField] private float timeUntilEnemyShoots;
     void Awake()
     {
         _player = GameObject.FindGameObjectWithTag("Player");
         _playerTransform = _player.transform;
+        StartCoroutine(TimerRoutine());
     }
     
     
@@ -43,11 +45,11 @@ public class DetectPlayer : MonoBehaviour
                 transform.rotation = Quaternion.LookRotation(newDirection);
                 Debug.Log(hit.collider.gameObject.name);
 
-                if (_timerCoroutine)
+                if (!_timerCoroutine)
                 {
-                    AttackCheck();
+                    _timerCoroutine = true;
                 }
-                if (_timer >= 5)
+                if (_timer >= timeUntilEnemyShoots && _timerCoroutine)
                 {
                     _isShooting = true;
                     Debug.Log("You Died");
@@ -55,7 +57,8 @@ public class DetectPlayer : MonoBehaviour
             }
             else
             {
-                _timerCoroutine = true;
+                _timer = 0;
+                _timerCoroutine = false;
                 
                 if (_rayDirection == 0)
                 {
@@ -78,7 +81,8 @@ public class DetectPlayer : MonoBehaviour
         }
         else if (Physics.Raycast(_ray, out hit, 1000))
         {
-            _timerCoroutine = true;
+            _timer = 0;
+            _timerCoroutine = false;
             
             if (hit.collider.transform != _playerTransform)
             {
@@ -122,13 +126,7 @@ public class DetectPlayer : MonoBehaviour
         }
     }
 
-    private void AttackCheck()
-    {
-        StopCoroutine(TimerRoutine());
-        _timer = 0;
-        _timerCoroutine = false;
-        StartCoroutine(TimerRoutine());
-    }
+   
     IEnumerator TimerRoutine ()
     {
         WaitForSeconds delay = new WaitForSeconds(1);
