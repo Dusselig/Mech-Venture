@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.Serialization;
 
@@ -11,6 +12,10 @@ public class DetectPlayer : MonoBehaviour
     private Transform _playerTransform;
     private Ray _ray;
     private int _rayDirection;
+    private bool _isShooting;
+    
+    private bool _timerCoroutine;
+    [SerializeField]private float _timer;
     void Awake()
     {
         _player = GameObject.FindGameObjectWithTag("Player");
@@ -37,9 +42,21 @@ public class DetectPlayer : MonoBehaviour
                 Vector3 newDirection = Vector3.RotateTowards(transform.forward, playerDirection, singleStep, 0.0f);
                 transform.rotation = Quaternion.LookRotation(newDirection);
                 Debug.Log(hit.collider.gameObject.name);
+
+                if (_timerCoroutine)
+                {
+                    AttackCheck();
+                }
+                if (_timer >= 5)
+                {
+                    _isShooting = true;
+                    Debug.Log("You Died");
+                }
             }
             else
             {
+                _timerCoroutine = true;
+                
                 if (_rayDirection == 0)
                 {
                     this.transform.rotation = Quaternion.Euler(0, 0, 0);
@@ -61,6 +78,8 @@ public class DetectPlayer : MonoBehaviour
         }
         else if (Physics.Raycast(_ray, out hit, 1000))
         {
+            _timerCoroutine = true;
+            
             if (hit.collider.transform != _playerTransform)
             {
                 if (_rayDirection == 0)
@@ -100,6 +119,23 @@ public class DetectPlayer : MonoBehaviour
         else if (Mathf.Approximately(this.transform.rotation.eulerAngles.y, 270))
         {
             _rayDirection = 3;
+        }
+    }
+
+    private void AttackCheck()
+    {
+        StopCoroutine(TimerRoutine());
+        _timer = 0;
+        _timerCoroutine = false;
+        StartCoroutine(TimerRoutine());
+    }
+    IEnumerator TimerRoutine ()
+    {
+        WaitForSeconds delay = new WaitForSeconds(1);
+        while (true)
+        {
+            _timer += 1;
+            yield return delay;
         }
     }
 }
