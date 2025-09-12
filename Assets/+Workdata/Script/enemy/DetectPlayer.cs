@@ -8,17 +8,21 @@ public class DetectPlayer : MonoBehaviour
     
     [SerializeField]private LayerMask layerMaskToHit;
     [SerializeField]private LayerMask layerMaskToIgnore;
+    [SerializeField]private Transform body;
     private GameObject _player;
     private Transform _playerTransform;
     private Ray _ray;
     private int _rayDirection;
     private bool _isShooting;
+
+    public bool canMoveHead;
     
     private bool _timerCoroutine;
     [SerializeField] private float _timer;
     [SerializeField] private float timeUntilEnemyShoots;
     void Awake()
     {
+        canMoveHead = true;
         _player = GameObject.FindGameObjectWithTag("Player");
         _playerTransform = _player.transform;
         StartCoroutine(TimerRoutine());
@@ -31,6 +35,14 @@ public class DetectPlayer : MonoBehaviour
         CheckForRayCollisions();
     }
 
+    void Update()
+    {
+        if (canMoveHead)
+        {
+            
+        }
+    }
+
     private void CheckForRayCollisions()
     {
         _ray = new Ray(transform.position, transform.forward);
@@ -39,6 +51,8 @@ public class DetectPlayer : MonoBehaviour
         {
             if (hit.collider.transform == _playerTransform)
             {
+                canMoveHead = false;
+                
                 Vector3 playerDirection = _playerTransform.position - transform.position;
                 float singleStep = rotationSpeed * Time.deltaTime;
                 Vector3 newDirection = Vector3.RotateTowards(transform.forward, playerDirection, singleStep, 0.0f);
@@ -57,25 +71,11 @@ public class DetectPlayer : MonoBehaviour
             }
             else
             {
+                canMoveHead = true;
                 _timer = 0;
                 _timerCoroutine = false;
                 
-                if (_rayDirection == 0)
-                {
-                    this.transform.rotation = Quaternion.Euler(0, 0, 0);
-                }
-                else if (_rayDirection == 1)
-                {
-                    this.transform.rotation = Quaternion.Euler(0, 90, 0);
-                }
-                else if (_rayDirection == 2)
-                { 
-                    this.transform.rotation = Quaternion.Euler(0, 180, 0);
-                }
-                else if (_rayDirection == 3)
-                { 
-                    this.transform.rotation = Quaternion.Euler(0, 270, 0);
-                }
+                CorrectRotation();
             }
                 
         }
@@ -86,22 +86,9 @@ public class DetectPlayer : MonoBehaviour
             
             if (hit.collider.transform != _playerTransform)
             {
-                if (_rayDirection == 0)
-                {
-                    this.transform.rotation = Quaternion.Euler(0, 0, 0);
-                }
-                else if (_rayDirection == 1)
-                {
-                    this.transform.rotation = Quaternion.Euler(0, 90, 0);
-                }
-                else if (_rayDirection == 2)
-                { 
-                    this.transform.rotation = Quaternion.Euler(0, 180, 0);
-                }
-                else if (_rayDirection == 3)
-                { 
-                    this.transform.rotation = Quaternion.Euler(0, 270, 0);
-                }
+                canMoveHead = true;
+
+                CorrectRotation();
             }
         }
         
@@ -126,6 +113,28 @@ public class DetectPlayer : MonoBehaviour
         }
     }
 
+    private void CorrectRotation()
+    {
+        this.transform.rotation = body.rotation;
+        /*
+        if (_rayDirection == 0)
+        {
+            this.transform.rotation = Quaternion.Euler(0, 0, 0);
+        }
+        else if (_rayDirection == 1)
+        {
+            this.transform.rotation = Quaternion.Euler(0, 90, 0);
+        }
+        else if (_rayDirection == 2)
+        {
+            this.transform.rotation = Quaternion.Euler(0, 180, 0);
+        }
+        else if (_rayDirection == 3)
+        {
+            this.transform.rotation = Quaternion.Euler(0, 270, 0);
+        }
+        */
+    }
    
     IEnumerator TimerRoutine ()
     {
