@@ -20,8 +20,11 @@ public class DetectPlayer : MonoBehaviour
     private bool _timerCoroutine;
     [SerializeField] private float _timer;
     [SerializeField] private float timeUntilEnemyShoots;
+    
+    private InGamePanelManager _inGamePanelManager;
     void Awake()
     {
+        _inGamePanelManager = GameObject.Find("Manager").GetComponent<InGamePanelManager>();
         canMoveHead = true;
         _player = GameObject.FindGameObjectWithTag("Player");
         _playerTransform = _player.transform;
@@ -37,10 +40,7 @@ public class DetectPlayer : MonoBehaviour
 
     void Update()
     {
-        if (canMoveHead)
-        {
-            
-        }
+        
     }
 
     private void CheckForRayCollisions()
@@ -67,6 +67,7 @@ public class DetectPlayer : MonoBehaviour
                 {
                     _isShooting = true;
                     Debug.Log("You Died");
+                    _inGamePanelManager.OpenLosePanel();
                 }
             }
             else
@@ -74,8 +75,11 @@ public class DetectPlayer : MonoBehaviour
                 canMoveHead = true;
                 _timer = 0;
                 _timerCoroutine = false;
+                if (canMoveHead)
+                {
+                    CorrectRotation();
+                }
                 
-                CorrectRotation();
             }
                 
         }
@@ -87,8 +91,10 @@ public class DetectPlayer : MonoBehaviour
             if (hit.collider.transform != _playerTransform)
             {
                 canMoveHead = true;
-
-                CorrectRotation();
+                if (canMoveHead)
+                {
+                    CorrectRotation();
+                }
             }
         }
         

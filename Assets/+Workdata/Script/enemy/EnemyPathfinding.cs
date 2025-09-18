@@ -24,6 +24,7 @@ public class EnemyPathfinding : MonoBehaviour
         _canmove = true;
         _agent.isStopped = false;
         _agent.autoRepath = true;
+        _agent.updateRotation = true;
     }
 
     void Update()
@@ -33,16 +34,16 @@ public class EnemyPathfinding : MonoBehaviour
             DetectPointDistance();
             MoveToDestination();
             _canmove = false;
+            
+            
         }
         
-        if (_agent.remainingDistance==0)
+        if (Mathf.Approximately(_agent.remainingDistance, Mathf.Abs(0)))
         {
             _canmove = true;
         }
         
     }
-   
-
     private void DetectPointDistance()
     {
         _distanceToA = Vector3.Distance(_agent.transform.position, pointA.position);
