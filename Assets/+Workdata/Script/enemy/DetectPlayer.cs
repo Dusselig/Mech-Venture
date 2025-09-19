@@ -13,12 +13,12 @@ public class DetectPlayer : MonoBehaviour
     private Transform _playerTransform;
     private Ray _ray;
     private int _rayDirection;
-    private bool _isShooting;
+    
 
     public bool canMoveHead;
     
     private bool _timerCoroutine;
-    [SerializeField] private float _timer;
+    private float _timer;
     [SerializeField] private float timeUntilEnemyShoots;
     
     private InGamePanelManager _inGamePanelManager;
@@ -31,18 +31,11 @@ public class DetectPlayer : MonoBehaviour
         StartCoroutine(TimerRoutine());
     }
     
-    
     void FixedUpdate()
     {
-        CheckRotation();
         CheckForRayCollisions();
     }
-
-    void Update()
-    {
-        
-    }
-
+    
     private void CheckForRayCollisions()
     {
         _ray = new Ray(transform.position, transform.forward);
@@ -65,7 +58,7 @@ public class DetectPlayer : MonoBehaviour
                 }
                 if (_timer >= timeUntilEnemyShoots && _timerCoroutine)
                 {
-                    _isShooting = true;
+                    //player loses
                     Debug.Log("You Died");
                     _inGamePanelManager.OpenLosePanel();
                 }
@@ -99,47 +92,12 @@ public class DetectPlayer : MonoBehaviour
         }
         
     }
-    private void CheckRotation()
-    {
-        if (Mathf.Approximately(this.transform.rotation.eulerAngles.y, 0))
-        {
-            _rayDirection = 0;
-        }
-        else if (Mathf.Approximately(this.transform.rotation.eulerAngles.y, 90))
-        {
-            _rayDirection = 1;
-        }
-        else if (Mathf.Approximately(this.transform.rotation.eulerAngles.y, 180))
-        {
-            _rayDirection = 2;
-        }
-        else if (Mathf.Approximately(this.transform.rotation.eulerAngles.y, 270))
-        {
-            _rayDirection = 3;
-        }
-    }
+    
 
     private void CorrectRotation()
     {
         this.transform.rotation = body.rotation;
-        /*
-        if (_rayDirection == 0)
-        {
-            this.transform.rotation = Quaternion.Euler(0, 0, 0);
-        }
-        else if (_rayDirection == 1)
-        {
-            this.transform.rotation = Quaternion.Euler(0, 90, 0);
-        }
-        else if (_rayDirection == 2)
-        {
-            this.transform.rotation = Quaternion.Euler(0, 180, 0);
-        }
-        else if (_rayDirection == 3)
-        {
-            this.transform.rotation = Quaternion.Euler(0, 270, 0);
-        }
-        */
+        
     }
    
     IEnumerator TimerRoutine ()
