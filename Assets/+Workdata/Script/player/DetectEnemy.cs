@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class DetectEnemy : MonoBehaviour
@@ -8,12 +9,16 @@ public class DetectEnemy : MonoBehaviour
     private Light _enemyLight;
     private bool _isDetecting = true;
     [SerializeField] private int lightTimer;
+    
+    //[SerializeField] private List<GameObject> detectedEnemies;
+    
     private void Update()
     {
-        _ray = new Ray(transform.position, -transform.right);
+        _ray = new Ray(transform.position, transform.forward);
         Debug.DrawRay(_ray.origin, _ray.direction * 1000, Color.green);
         if (Physics.Raycast(_ray, out _hit, 1000) && _hit.transform.CompareTag(("EnemyTakeDownZone")))
         {
+            
             GameObject tempObject = _hit.transform.gameObject;
             _enemyLight = tempObject.GetComponentInParent<Light>();
             _enemyLight.enabled = true;
