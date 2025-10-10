@@ -1,11 +1,8 @@
 using System.Collections;
 using UnityEngine;
-using UnityEngine.Serialization;
-
 public class DetectPlayer : MonoBehaviour
 {
     [SerializeField] private float rotationSpeed;
-    
     [SerializeField]private LayerMask layerMaskToHit;
     [SerializeField]private LayerMask layerMaskToIgnore;
     [SerializeField]private Transform body;
@@ -13,17 +10,18 @@ public class DetectPlayer : MonoBehaviour
     private Transform _playerTransform;
     private Ray _ray;
     private int _rayDirection;
-    
-
-    public bool canMoveHead;
-    
+        
     private bool _timerCoroutine;
     private float _timer;
     [SerializeField] private float timeUntilEnemyShoots;
-    
+
     private InGamePanelManager _inGamePanelManager;
+    private EnemyPathfinding _enemyPathfinding;
+    
+    public bool canMoveHead;
     void Awake()
     {
+        _enemyPathfinding = gameObject.GetComponentInParent<EnemyPathfinding>();
         _inGamePanelManager = GameObject.Find("Manager").GetComponent<InGamePanelManager>();
         canMoveHead = true;
         _player = GameObject.FindGameObjectWithTag("Player");
@@ -45,6 +43,7 @@ public class DetectPlayer : MonoBehaviour
             if (hit.collider.transform == _playerTransform)
             {
                 canMoveHead = false;
+                _enemyPathfinding.CantMove();
                 
                 Vector3 playerDirection = _playerTransform.position - transform.position;
                 float singleStep = rotationSpeed * Time.deltaTime;
@@ -65,6 +64,7 @@ public class DetectPlayer : MonoBehaviour
             }
             else
             {
+                _enemyPathfinding.CanMove();
                 canMoveHead = true;
                 _timer = 0;
                 _timerCoroutine = false;
@@ -90,16 +90,11 @@ public class DetectPlayer : MonoBehaviour
                 }
             }
         }
-        
     }
-    
-
     private void CorrectRotation()
     {
         this.transform.rotation = body.rotation;
-        
     }
-   
     IEnumerator TimerRoutine ()
     {
         WaitForSeconds delay = new WaitForSeconds(1);

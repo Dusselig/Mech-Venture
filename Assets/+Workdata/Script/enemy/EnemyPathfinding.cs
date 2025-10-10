@@ -24,8 +24,13 @@ public class EnemyPathfinding : MonoBehaviour
     {
         if (_canmove)
         {
+            _agent.isStopped = false;
             Pathing();
-            
+        }
+
+        if (!_canmove)
+        {
+            _agent.isStopped = true;
         }
     }
 

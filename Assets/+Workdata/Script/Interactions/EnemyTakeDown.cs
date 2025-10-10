@@ -15,7 +15,7 @@ public class EnemyTakeDown : MonoBehaviour
             
             if (Input.GetKeyDown(KeyCode.E))
             {
-                Destroy(other.transform.parent.gameObject.transform.parent.gameObject);
+                Destroy(other.transform.parent.gameObject.transform.gameObject);
                 Debug.Log("killed enemy");
                 _inGamePanelManager.CloseTakedownPanel();
             }
