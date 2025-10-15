@@ -12,14 +12,11 @@ public class EnemyPathfinding : MonoBehaviour
     private bool _canmove;
     
     private NavMeshAgent _agent;
-    
-    
     void Start()
     {
         _agent = GetComponent<NavMeshAgent>();
         _canmove = true;
     }
-
     void Update()
     {
         if (_canmove)
@@ -27,23 +24,19 @@ public class EnemyPathfinding : MonoBehaviour
             _agent.isStopped = false;
             Pathing();
         }
-
         if (!_canmove)
         {
             _agent.isStopped = true;
         }
     }
-
     public void CanMove()
     {
         _canmove = true;
     }
-
     public void CantMove()
     {
         _canmove = false;
     }
-
     private void Pathing()
     {
         if (points.Count == 0)
@@ -51,13 +44,10 @@ public class EnemyPathfinding : MonoBehaviour
             return;
         }
         float distanceToPoint = Vector3.Distance(points[currentPointIndex].position, transform.position);
-
         if (distanceToPoint <= 3f)
         {
             currentPointIndex = (currentPointIndex + 1) % points.Count;
         }
-        
         _agent.SetDestination(points[currentPointIndex].position);
     }
-    
 }

@@ -12,10 +12,8 @@ public class PlayerFollowCursor : MonoBehaviour
     
     void Start()
     {
-        
         transform.rotation = Quaternion.identity;
         _target = this.transform;
-        
     }
     
     void Update()
@@ -26,7 +24,6 @@ public class PlayerFollowCursor : MonoBehaviour
         _mousePos.y = _mousePos.y - _objectPos.y;
         _angle = Mathf.Atan2(_mousePos.y, _mousePos.x) *Mathf.Rad2Deg;
         transform.rotation = Quaternion.Euler(-90, -_angle +90, 0);
-        
     }
     
 }
