@@ -3,17 +3,10 @@ using UnityEngine;
 public class PlayerMovement : MonoBehaviour
 {
    [SerializeField]private float movementSpeed = 1.0f;
-  
-
-   void Start()
-   {
-      
-   }
    void Update()
    {
       PlayerWalk();
    }
-   
    private void PlayerWalk()
    {
       float movementX = Input.GetAxis("Horizontal") * movementSpeed * Time.deltaTime;

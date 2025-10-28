@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 public class DetectPlayer : MonoBehaviour
 {
+    #region Variables
     [SerializeField] private float rotationSpeed;
     [SerializeField]private LayerMask layerMaskToHit;
     [SerializeField]private LayerMask layerMaskToIgnore;
@@ -19,6 +20,8 @@ public class DetectPlayer : MonoBehaviour
     private EnemyPathfinding _enemyPathfinding;
     
     public bool canMoveHead;
+    #endregion
+   
     void Awake()
     {
         _enemyPathfinding = gameObject.GetComponentInParent<EnemyPathfinding>();
@@ -28,67 +31,51 @@ public class DetectPlayer : MonoBehaviour
         _playerTransform = _player.transform;
         StartCoroutine(TimerRoutine());
     }
-    
     void FixedUpdate()
     {
         CheckForRayCollisions();
     }
-    
     private void CheckForRayCollisions()
     {
         _ray = new Ray(transform.position, transform.forward);
         RaycastHit hit;
-        if (Physics.Raycast(_ray, out hit, 10 ))
+        if (Physics.Raycast(_ray, out hit, 10 ) && hit.collider.transform == _playerTransform)
         {
-            if (hit.collider.transform == _playerTransform)
+            canMoveHead = false;
+            _enemyPathfinding.CantMove();
+            HeadRotationFollowsPlayer();
+            if (!_timerCoroutine)
             {
-                canMoveHead = false;
-                _enemyPathfinding.CantMove();
-                
-                Vector3 playerDirection = _playerTransform.position - transform.position;
-                float singleStep = rotationSpeed * Time.deltaTime;
-                Vector3 newDirection = Vector3.RotateTowards(transform.forward, playerDirection, singleStep, 0.0f);
-                transform.rotation = Quaternion.LookRotation(newDirection);
-                Debug.Log(hit.collider.gameObject.name);
-
-                if (!_timerCoroutine)
-                {
-                    _timerCoroutine = true;
-                }
-                if (_timer >= timeUntilEnemyShoots && _timerCoroutine)
-                {
-                    //player loses
-                    Debug.Log("You Died");
-                    _inGamePanelManager.OpenLosePanel();
-                }
+                _timerCoroutine = true;
             }
-            else
+            if (_timer >= timeUntilEnemyShoots && _timerCoroutine)
             {
-                _enemyPathfinding.CanMove();
-                canMoveHead = true;
-                _timer = 0;
-                _timerCoroutine = false;
-                if (canMoveHead)
-                {
-                    CorrectRotation();
-                }
-                
+                //player loses
+                Debug.Log("You Died");
+                _inGamePanelManager.OpenLosePanel();
             }
-                
         }
-        else if (Physics.Raycast(_ray, out hit, 1000))
+        else
         {
-            _timer = 0;
-            _timerCoroutine = false;
-            
-            if (hit.collider.transform != _playerTransform)
-            {
-                canMoveHead = true;
-                if (canMoveHead)
-                {
-                    CorrectRotation();
-                }
-            }
+            PlayerIsOutOfSight();
+        }
+    }
+    private void HeadRotationFollowsPlayer()
+    {
+        Vector3 playerDirection = _playerTransform.position - transform.position;
+        float singleStep = rotationSpeed * Time.deltaTime;
+        Vector3 newDirection = Vector3.RotateTowards(transform.forward, playerDirection, singleStep, 0.0f);
+        transform.rotation = Quaternion.LookRotation(newDirection);
+    }
+    private void PlayerIsOutOfSight()
+    {
+        _enemyPathfinding.CanMove();
+        canMoveHead = true;
+        _timer = 0;
+        _timerCoroutine = false;
+        if (canMoveHead)
+        {
+            CorrectRotation();
         }
     }
     private void CorrectRotation()
