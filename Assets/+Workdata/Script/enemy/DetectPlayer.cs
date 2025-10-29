@@ -25,7 +25,7 @@ public class DetectPlayer : MonoBehaviour
     void Awake()
     {
         _enemyPathfinding = gameObject.GetComponentInParent<EnemyPathfinding>();
-        _inGamePanelManager = GameObject.Find("Manager").GetComponent<InGamePanelManager>();
+        _inGamePanelManager = GameObject.Find("UI_Manager").GetComponent<InGamePanelManager>();
         canMoveHead = true;
         _player = GameObject.FindGameObjectWithTag("Player");
         _playerTransform = _player.transform;

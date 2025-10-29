@@ -10,8 +10,9 @@ GameObject:
   m_Component:
   - component: {fileID: 9038774777508639353}
   - component: {fileID: 8733285396758234057}
+  - component: {fileID: 1590699289119990665}
   m_Layer: 0
-  m_Name: Manager
+  m_Name: UI_Manager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -46,3 +47,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   losePanel: {fileID: 0}
   takedownPanel: {fileID: 0}
+  inGameUIPanel: {fileID: 0}
+--- !u!114 &1590699289119990665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2203869625425725946}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7baa2007991e70e4a834f7cb691c7135, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mailButton: {fileID: 0}
