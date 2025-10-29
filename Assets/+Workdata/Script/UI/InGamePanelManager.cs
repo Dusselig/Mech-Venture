@@ -1,16 +1,19 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class InGamePanelManager : MonoBehaviour
 {
     [SerializeField] private GameObject losePanel;
     [SerializeField] private GameObject takedownPanel;
     [SerializeField] private GameObject inGameUIPanel;
+    [SerializeField] private Button closeLosePanelButton;
     void Start()
     {
         losePanel.SetActive(false);
         takedownPanel.SetActive(false);
         inGameUIPanel.SetActive(true);
+        closeLosePanelButton.onClick.AddListener(RestartLevel);
     }
 
     public void OpenTakedownPanel()
@@ -26,6 +29,8 @@ public class InGamePanelManager : MonoBehaviour
     public void OpenLosePanel()
     {
         losePanel.SetActive(true);
+        takedownPanel.SetActive(false);
+        inGameUIPanel.SetActive(false);
         Time.timeScale = 0f;
     }
 
