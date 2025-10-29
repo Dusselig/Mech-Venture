@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class InGamePanelManager : MonoBehaviour
 {
@@ -25,11 +26,20 @@ public class InGamePanelManager : MonoBehaviour
     public void OpenLosePanel()
     {
         losePanel.SetActive(true);
+        Time.timeScale = 0f;
     }
 
     public void CloseLosePanel()
     {
         losePanel.SetActive(false);
+        Time.timeScale = 1f;
+    }
+    
+    public void RestartLevel()
+    { 
+        Time.timeScale = 1f;
+        Scene currentScene = SceneManager.GetActiveScene();
+        SceneManager.LoadScene(currentScene.name);
     }
 
     public void OpenInGameUIPanel()

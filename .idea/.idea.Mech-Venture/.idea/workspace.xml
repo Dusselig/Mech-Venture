@@ -5,18 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c1c8242e-223c-4263-b3ca-d444d4934fe0" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Mech-Venture/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Mech-Venture/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Prefabs/materials/Ground.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Prefabs/materials/Ground.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Prefabs/materials/Wall.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Prefabs/materials/Wall.mat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_planning.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_planning.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_planning/LightingData.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_planning/LightingData.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_planning/NavMesh-Navmash.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_planning/NavMesh-Navmash.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_planning/ReflectionProbe-0.exr" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_planning/ReflectionProbe-0.exr.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/materials.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/materials/Ground.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/materials/Ground.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/materials/Test.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/materials/Test.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/materials/Wall.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/materials/Wall.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Script/UI/InGamePanelManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Script/UI/InGamePanelManager.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -105,6 +98,8 @@
       <workItem from="1760094335345" duration="5000" />
       <workItem from="1760094649592" duration="4000" />
       <workItem from="1761663099878" duration="12000" />
+      <workItem from="1761743071309" duration="1490000" />
+      <workItem from="1761744624107" duration="4000" />
     </task>
     <servers />
   </component>
@@ -113,7 +108,6 @@
   </component>
   <component name="UnityProjectConfiguration" hasMinimizedUI="true" />
   <component name="UnityProjectDiscoverer">
-    <option name="hasUnityReference" value="true" />
     <option name="unityProject" value="true" />
     <option name="unityProjectFolder" value="true" />
   </component>
