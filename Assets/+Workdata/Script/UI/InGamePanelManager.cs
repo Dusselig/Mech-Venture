@@ -4,10 +4,12 @@ public class InGamePanelManager : MonoBehaviour
 {
     [SerializeField] private GameObject losePanel;
     [SerializeField] private GameObject takedownPanel;
+    [SerializeField] private GameObject inGameUIPanel;
     void Start()
     {
         losePanel.SetActive(false);
         takedownPanel.SetActive(false);
+        inGameUIPanel.SetActive(true);
     }
 
     public void OpenTakedownPanel()
@@ -29,4 +31,15 @@ public class InGamePanelManager : MonoBehaviour
     {
         losePanel.SetActive(false);
     }
+
+    public void OpenInGameUIPanel()
+    {
+        inGameUIPanel.SetActive(true);
+    }
+
+    public void CloseInGameUIPanel()
+    {
+        inGameUIPanel.SetActive(false);
+    }
+    
 }
