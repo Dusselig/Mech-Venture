@@ -241,8 +241,8 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 256
   body: {fileID: 6930029434875055392}
-  canMoveHead: 0
   timeUntilEnemyShoots: 3
+  canMoveHead: 0
 --- !u!114 &6014703193631698530
 MonoBehaviour:
   m_ObjectHideFlags: 0
