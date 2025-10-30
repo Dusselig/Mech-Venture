@@ -6,7 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="c1c8242e-223c-4263-b3ca-d444d4934fe0" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Mech-Venture/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Mech-Venture/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Script/UI/InGamePanelManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Script/UI/InGamePanelManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_planning/NavMesh-Navmash.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_planning/NavMesh-Navmash.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -98,6 +98,7 @@
       <workItem from="1761743071309" duration="1490000" />
       <workItem from="1761744624107" duration="4000" />
       <workItem from="1761751354082" duration="621000" />
+      <workItem from="1761822590193" duration="579000" />
     </task>
     <servers />
   </component>
