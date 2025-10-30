@@ -37,7 +37,7 @@ public class DetectPlayer : MonoBehaviour
     }
     private void CheckForRayCollisions()
     {
-        _ray = new Ray(transform.position, -transform.forward);
+        _ray = new Ray(transform.position, transform.forward);
         RaycastHit hit;
         if (Physics.Raycast(_ray, out hit, 10 ) && hit.collider.transform == _playerTransform)
         {
