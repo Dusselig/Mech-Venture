@@ -3,6 +3,8 @@ using UnityEngine;
 public class DetectPlayer : MonoBehaviour
 {
     #region Variables
+
+    [SerializeField] private float lineOfSide;
     [SerializeField] private float rotationSpeed;
     [SerializeField]private LayerMask layerMaskToHit;
     [SerializeField]private LayerMask layerMaskToIgnore;
@@ -39,7 +41,7 @@ public class DetectPlayer : MonoBehaviour
     {
         _ray = new Ray(transform.position, transform.forward);
         RaycastHit hit;
-        if (Physics.Raycast(_ray, out hit, 10 ) && hit.collider.transform == _playerTransform)
+        if (Physics.Raycast(_ray, out hit, lineOfSide ) && hit.collider.transform == _playerTransform)
         {
             canMoveHead = false;
             _enemyPathfinding.CantMove();
