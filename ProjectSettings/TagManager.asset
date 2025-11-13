@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Wall
   - EnemyTakeDownZone
+  - UI_Manager
   layers:
   - Default
   - TransparentFX
