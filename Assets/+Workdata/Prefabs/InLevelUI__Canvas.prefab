@@ -1419,7 +1419,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Win
   winCondition: 2
   winConditionCount: 0
-  inGamePanelManager: {fileID: 0}
+  inGamePanelManager: {fileID: 2820725048993677866}
 --- !u!1 &5919228181356917834
 GameObject:
   m_ObjectHideFlags: 0
@@ -2180,3 +2180,14 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 9038774777508639353, guid: a30c40e945b98ab4fa1bcdc40d72795a, type: 3}
   m_PrefabInstance: {fileID: 6780141410196718051}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2820725048993677866 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8733285396758234057, guid: a30c40e945b98ab4fa1bcdc40d72795a, type: 3}
+  m_PrefabInstance: {fileID: 6780141410196718051}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a3971d7cece66b4695caf28f3af1b3a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
