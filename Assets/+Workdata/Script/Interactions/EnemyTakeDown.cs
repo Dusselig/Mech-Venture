@@ -5,7 +5,7 @@ using UnityEngine.Rendering;
 public class EnemyTakeDown : MonoBehaviour
 {
     [SerializeField]private InGamePanelManager _inGamePanelManager;
-
+    private KillTrigger _killTrigger;
     
     private void OnTriggerStay(Collider other)
     {
@@ -15,8 +15,14 @@ public class EnemyTakeDown : MonoBehaviour
             
             if (Input.GetKeyDown(KeyCode.E))
             {
+                if (other.GetComponentInParent<KillTrigger>() != null)
+                {
+                    _killTrigger = other.GetComponentInParent<KillTrigger>();
+                    Debug.Log("DestroyedGameObject");
+                    _killTrigger.DestroyedGameObject();
+                }
+                
                 Destroy(other.transform.parent.gameObject.transform.gameObject);
-                Debug.Log("killed enemy");
                 _inGamePanelManager.CloseTakedownPanel();
             }
         }
