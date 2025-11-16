@@ -660,7 +660,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 11
   m_Type: 1
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
   m_Intensity: 2
   m_Range: 10
   m_SpotAngle: 30
@@ -1582,6 +1582,10 @@ PrefabInstance:
     - target: {fileID: 218928387032178369, guid: b48785bc8f767094eaffff7b767772ed, type: 3}
       propertyPath: m_AgentTypeID
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 778507518586924216, guid: b48785bc8f767094eaffff7b767772ed, type: 3}
+      propertyPath: points.Array.size
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 778507518586924216, guid: b48785bc8f767094eaffff7b767772ed, type: 3}
       propertyPath: 'points.Array.data[0]'
@@ -4296,6 +4300,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 778507518586924216, guid: b48785bc8f767094eaffff7b767772ed, type: 3}
+      propertyPath: points.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 778507518586924216, guid: b48785bc8f767094eaffff7b767772ed, type: 3}
       propertyPath: 'points.Array.data[0]'
       value: 
       objectReference: {fileID: 672703363}
@@ -5532,6 +5540,10 @@ PrefabInstance:
     - target: {fileID: 218928387032178369, guid: b48785bc8f767094eaffff7b767772ed, type: 3}
       propertyPath: m_AgentTypeID
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 778507518586924216, guid: b48785bc8f767094eaffff7b767772ed, type: 3}
+      propertyPath: points.Array.size
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 778507518586924216, guid: b48785bc8f767094eaffff7b767772ed, type: 3}
       propertyPath: 'points.Array.data[0]'

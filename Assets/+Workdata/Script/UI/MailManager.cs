@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
@@ -30,13 +31,21 @@ public class MailManager : MonoBehaviour
 
     public static MailManager Instance { get; private set; }
 
+    public List<SO_Mail> allQuests = new List<SO_Mail>();
+    private int currentQuest = 1;
+    
     private List<SO_Mail> activeQuests = new List<SO_Mail>();
     private List<SO_Mail> completedQuests = new List<SO_Mail>();
 
     // Unity Events for other scripts to subscribe to
     public UnityEvent<SO_Mail> OnQuestStarted;
     public UnityEvent<SO_Mail> OnQuestCompleted;
-
+    
+    [SerializeField]private TMP_Text questNameText;
+    [SerializeField]private TMP_Text descriptionText;
+    
+    [SerializeField]private Win wincondition;
+    
     private void Awake()
     {
         if (Instance == null)
@@ -48,27 +57,37 @@ public class MailManager : MonoBehaviour
         {
             Destroy(gameObject);
         }
+        
+        //activeQuests.Add (allQuests[0]);
+        StartQuest(allQuests[0]);
     }
 
     public void StartQuest(SO_Mail quest)
     {
-        Debug.Log("StartQuest!");
         if (!activeQuests.Contains(quest))
         {
             activeQuests.Add(quest);
             quest.Initialize();
             OnQuestStarted?.Invoke(quest);
+            questNameText.text = "";
+            questNameText.text += quest.questName;
+            descriptionText.text = "";
+            descriptionText.text = quest.description;
         }
     }
+    
 
     public void CompleteQuest(SO_Mail quest)
     {
+        wincondition.WinPlus();
         if (activeQuests.Contains(quest))
         {
             activeQuests.Remove(quest);
             completedQuests.Add(quest);
             OnQuestCompleted?.Invoke(quest);
-            Debug.Log("Quest is Completed!");
+            //activeQuests.Add (allQuests[0 + currentQuest]);
+            StartQuest(allQuests[0 + currentQuest]);
+            currentQuest++;
         }
     }
 }

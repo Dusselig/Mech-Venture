@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "Mail", menuName = "Scriptable Objects/Mail")]
@@ -13,7 +14,6 @@ public class SO_Mail : ScriptableObject
         foreach (var goal in goals)
         {
             goal.InitializeGoal();
-            Debug.Log(goal);
         }
     }
 

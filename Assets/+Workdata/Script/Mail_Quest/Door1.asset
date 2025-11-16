@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 69007b067f2bf034a842ce4b2121a625, type: 3}
   m_Name: Door1
   m_EditorClassIdentifier: 
-  goalDescription: Find a way to the next room
+  goalDescription: Find a way to the next room!
   currentAmount: 0
   requiredAmount: 1
   isCompleted: 0

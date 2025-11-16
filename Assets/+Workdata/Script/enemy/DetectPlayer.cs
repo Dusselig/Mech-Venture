@@ -1,8 +1,14 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.Serialization;
+
 public class DetectPlayer : MonoBehaviour
 {
     #region Variables
+
+    public float _side = 22;
+    [SerializeField] private float lineOfSide;
+    [SerializeField] private float notOutOfSide;
     [SerializeField] private float rotationSpeed;
     [SerializeField]private LayerMask layerMaskToHit;
     [SerializeField]private LayerMask layerMaskToIgnore;
@@ -25,11 +31,12 @@ public class DetectPlayer : MonoBehaviour
     void Awake()
     {
         _enemyPathfinding = gameObject.GetComponentInParent<EnemyPathfinding>();
-        _inGamePanelManager = GameObject.Find("UI_Manager").GetComponent<InGamePanelManager>();
+        _inGamePanelManager = GameObject.FindWithTag("UI_Manager").GetComponent<InGamePanelManager>();
         canMoveHead = true;
         _player = GameObject.FindGameObjectWithTag("Player");
         _playerTransform = _player.transform;
         StartCoroutine(TimerRoutine());
+
     }
     void FixedUpdate()
     {
@@ -39,8 +46,9 @@ public class DetectPlayer : MonoBehaviour
     {
         _ray = new Ray(transform.position, transform.forward);
         RaycastHit hit;
-        if (Physics.Raycast(_ray, out hit, 10 ) && hit.collider.transform == _playerTransform)
+        if (Physics.Raycast(_ray, out hit, _side ) && hit.collider.transform == _playerTransform)
         {
+            _side = notOutOfSide;
             canMoveHead = false;
             _enemyPathfinding.CantMove();
             HeadRotationFollowsPlayer();
@@ -69,6 +77,7 @@ public class DetectPlayer : MonoBehaviour
     }
     private void PlayerIsOutOfSight()
     {
+        _side = lineOfSide;
         _enemyPathfinding.CanMove();
         canMoveHead = true;
         _timer = 0;
