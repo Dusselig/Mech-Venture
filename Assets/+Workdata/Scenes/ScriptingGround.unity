@@ -3156,7 +3156,7 @@ MonoBehaviour:
   visionBlockMask:
     serializedVersion: 2
     m_Bits: 768
-  enemyInVision: 0
+  enemyInVision: 
 --- !u!4 &1332234125 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3678497666178599251, guid: cafc63b7a2be2864a9827b7372fe9560, type: 3}
@@ -5448,6 +5448,10 @@ PrefabInstance:
       propertyPath: visionBlockMask.m_Bits
       value: 768
       objectReference: {fileID: 0}
+    - target: {fileID: 5213011760626524512, guid: 72318ffb4aea9314caafd8bb712c6f7a, type: 3}
+      propertyPath: enemyInVision.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6265362228511920012, guid: 72318ffb4aea9314caafd8bb712c6f7a, type: 3}
       propertyPath: _inGamePanelManager
       value: 
@@ -5714,7 +5718,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   lightTimer: 4
-  hitEnemyForLight: 0
+  enemyLightInRange: 0
 --- !u!114 &4308267925367214153
 MonoBehaviour:
   m_ObjectHideFlags: 0
