@@ -5,8 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c1c8242e-223c-4263-b3ca-d444d4934fe0" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Mech-Venture/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Mech-Venture/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_planning/NavMesh-Navmash.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_planning/NavMesh-Navmash.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_1.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_1.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_planning.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Scenes/Level_planning.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/ShaderGraphSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ShaderGraphSettings.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -99,6 +100,7 @@
       <workItem from="1761744624107" duration="4000" />
       <workItem from="1761751354082" duration="621000" />
       <workItem from="1761822590193" duration="579000" />
+      <workItem from="1763298602508" duration="18000" />
     </task>
     <servers />
   </component>
@@ -107,7 +109,6 @@
   </component>
   <component name="UnityProjectConfiguration" hasMinimizedUI="true" />
   <component name="UnityProjectDiscoverer">
-    <option name="hasUnityReference" value="true" />
     <option name="unityProject" value="true" />
     <option name="unityProjectFolder" value="true" />
   </component>
