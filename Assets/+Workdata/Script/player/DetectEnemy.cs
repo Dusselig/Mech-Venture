@@ -23,16 +23,6 @@ public class DetectEnemy : MonoBehaviour
         StartCoroutine(FOVRoutine());
     }
     
-    void Update()
-    {
-        if (enemies.Count != 0)
-        {
-            for (int i = 0; i < enemies.Count; i++)
-            {
-                
-            }
-        }
-    }
     
     private IEnumerator FOVRoutine()
     {
@@ -58,7 +48,7 @@ public class DetectEnemy : MonoBehaviour
             Transform target = rangeChecks[i].transform;
             Vector3 targetDirection = (target.position - transform.position).normalized;
 
-            Debug.DrawRay(transform.position, -transform.up * 5, Color.red);
+            //Debug.DrawRay(transform.position, -transform.up * 5, Color.red);
 
             bool inAngle = Vector3.Angle(-transform.up, targetDirection) < angle / 2;
             float distanceToEnemy = Vector3.Distance(transform.position, target.position);
@@ -105,13 +95,13 @@ public class DetectEnemy : MonoBehaviour
     }
 }
     
-
+    /*
     private Vector3 DirectionFromAngle(float eulerY, float angleInDegrees)
     {
         angleInDegrees += eulerY;
 
         return new Vector3(Mathf.Sin(angleInDegrees * Mathf.Deg2Rad), 0, Mathf.Cos(angleInDegrees * Mathf.Deg2Rad));
     }
-    
+    */
     
 }

@@ -2,16 +2,12 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.Serialization;
 
+[RequireComponent(typeof(EnemyFieldOfView))]
 public class DetectPlayer : MonoBehaviour
 {
     #region Variables
-
-    public float _side = 22;
-    [SerializeField] private float lineOfSide;
-    [SerializeField] private float notOutOfSide;
+    
     [SerializeField] private float rotationSpeed;
-    [SerializeField]private LayerMask layerMaskToHit;
-    [SerializeField]private LayerMask layerMaskToIgnore;
     [SerializeField]private Transform body;
     private GameObject _player;
     private Transform _playerTransform;
@@ -26,6 +22,8 @@ public class DetectPlayer : MonoBehaviour
     private EnemyPathfinding _enemyPathfinding;
     
     public bool canMoveHead;
+    
+    private EnemyFieldOfView _fieldOfView;
     #endregion
    
     void Awake()
@@ -36,19 +34,17 @@ public class DetectPlayer : MonoBehaviour
         _player = GameObject.FindGameObjectWithTag("Player");
         _playerTransform = _player.transform;
         StartCoroutine(TimerRoutine());
+        _fieldOfView = this.GetComponent<EnemyFieldOfView>();
 
     }
     void FixedUpdate()
     {
-        CheckForRayCollisions();
+        CheckForPlayerInVision();
     }
-    private void CheckForRayCollisions()
+    private void CheckForPlayerInVision()
     {
-        _ray = new Ray(transform.position, transform.forward);
-        RaycastHit hit;
-        if (Physics.Raycast(_ray, out hit, _side ) && hit.collider.transform == _playerTransform)
+        if (_fieldOfView.playerInVision)
         {
-            _side = notOutOfSide;
             canMoveHead = false;
             _enemyPathfinding.CantMove();
             HeadRotationFollowsPlayer();
@@ -58,7 +54,6 @@ public class DetectPlayer : MonoBehaviour
             }
             if (_timer >= timeUntilEnemyShoots && _timerCoroutine)
             {
-                //player loses
                 Debug.Log("You Died");
                 _inGamePanelManager.OpenLosePanel();
             }
@@ -77,7 +72,6 @@ public class DetectPlayer : MonoBehaviour
     }
     private void PlayerIsOutOfSight()
     {
-        _side = lineOfSide;
         _enemyPathfinding.CanMove();
         canMoveHead = true;
         _timer = 0;
