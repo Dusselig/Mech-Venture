@@ -25,19 +25,4 @@ public class DetectEnemyEditor : Editor
 
         return new Vector3(Mathf.Sin(angleInDegrees * Mathf.Deg2Rad), 0, Mathf.Cos(angleInDegrees * Mathf.Deg2Rad));
     }
-    
-    /*
-    private void OnSceneGUI()
-    {
-        DetectEnemy player = (DetectEnemy)target;
-        
-        Color c = Color.yellow;
-        
-        Handles.color = new Color(c.r, c.g, c.b, 1);
-        Handles.DrawSolidDisc(player.transform.position, player.transform.up,player.radius);
-
-        Handles.color = c;
-        player.radius = Handles.ScaleValueHandle(player.radius, player.transform.position + player.transform.forward * player.radius,player.transform.rotation, 3, Handles.SphereHandleCap, 1);
-    }
-    */
 }
