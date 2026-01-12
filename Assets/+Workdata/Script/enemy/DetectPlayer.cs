@@ -6,26 +6,24 @@ using UnityEngine.Serialization;
 public class DetectPlayer : MonoBehaviour
 {
     #region Variables
-    
+
     [SerializeField] private float rotationSpeed;
-    [SerializeField]private Transform body;
+    [SerializeField] private Transform body;
     private GameObject _player;
     private Transform _playerTransform;
-    private Ray _ray;
-    private int _rayDirection;
-        
     private bool _timerCoroutine;
     private float _timer;
     [SerializeField] private float timeUntilEnemyShoots;
 
     private InGamePanelManager _inGamePanelManager;
     private EnemyPathfinding _enemyPathfinding;
-    
+
     public bool canMoveHead;
-    
+
     private EnemyFieldOfView _fieldOfView;
+
     #endregion
-   
+
     void Awake()
     {
         _enemyPathfinding = gameObject.GetComponentInParent<EnemyPathfinding>();
@@ -35,12 +33,13 @@ public class DetectPlayer : MonoBehaviour
         _playerTransform = _player.transform;
         StartCoroutine(TimerRoutine());
         _fieldOfView = this.GetComponent<EnemyFieldOfView>();
-
     }
+
     void FixedUpdate()
     {
         CheckForPlayerInVision();
     }
+
     private void CheckForPlayerInVision()
     {
         if (_fieldOfView.playerInVision)
@@ -52,6 +51,7 @@ public class DetectPlayer : MonoBehaviour
             {
                 _timerCoroutine = true;
             }
+
             if (_timer >= timeUntilEnemyShoots && _timerCoroutine)
             {
                 Debug.Log("You Died");
@@ -63,6 +63,7 @@ public class DetectPlayer : MonoBehaviour
             PlayerIsOutOfSight();
         }
     }
+
     private void HeadRotationFollowsPlayer()
     {
         Vector3 playerDirection = _playerTransform.position - transform.position;
@@ -70,6 +71,7 @@ public class DetectPlayer : MonoBehaviour
         Vector3 newDirection = Vector3.RotateTowards(transform.forward, playerDirection, singleStep, 0.0f);
         transform.rotation = Quaternion.LookRotation(newDirection);
     }
+
     private void PlayerIsOutOfSight()
     {
         _enemyPathfinding.CanMove();
@@ -81,11 +83,13 @@ public class DetectPlayer : MonoBehaviour
             CorrectRotation();
         }
     }
+
     private void CorrectRotation()
     {
         this.transform.rotation = body.rotation;
     }
-    IEnumerator TimerRoutine ()
+
+    IEnumerator TimerRoutine()
     {
         WaitForSeconds delay = new WaitForSeconds(1);
         while (true)
