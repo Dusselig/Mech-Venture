@@ -7,7 +7,7 @@ public class UnDetectEnemy : MonoBehaviour
     private Light enemyLight;
     
     public bool enemyLightInRange;
-    private bool _lightFrameCheck;
+    private bool _lightFrameCheck = false;
     private float _lightTimeStamp;
     
     
@@ -18,16 +18,16 @@ public class UnDetectEnemy : MonoBehaviour
 
     void Update()
     {
-        if (_lightFrameCheck != enemyLightInRange && enemyLightInRange == true)
+        if (!_lightFrameCheck && enemyLightInRange)
         {
             ActivateLight();
         }
-        else if (_lightFrameCheck != enemyLightInRange && enemyLightInRange == false)
+        else if (_lightFrameCheck && enemyLightInRange)
         {
             _lightTimeStamp = Time.timeSinceLevelLoad;
         }
 
-        if (_lightTimeStamp >= Time.timeSinceLevelLoad + lightTimer)
+        if (_lightTimeStamp + lightTimer <= Time.timeSinceLevelLoad)
         {
             DeactivateLight();
         }
@@ -36,10 +36,13 @@ public class UnDetectEnemy : MonoBehaviour
     private void ActivateLight()
     {
         enemyLight.enabled = true;
+        _lightFrameCheck = true;
+        _lightTimeStamp = Time.timeSinceLevelLoad;
     }
     private void DeactivateLight()
     {
         enemyLight.enabled = false;
+        _lightFrameCheck = false;
     }
     
 }
