@@ -38,7 +38,6 @@ public class EnemyFieldOfView : MonoBehaviour
             if (inAngle && !blocked)
             {
                 playerInVision = true;
-                Debug.Log("Player In Vision");
             }
             else
             { 
