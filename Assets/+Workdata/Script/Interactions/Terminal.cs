@@ -9,7 +9,7 @@ namespace _Workdata.Script.Interactions
 
         public void PressButton()
         { 
-            onButtonPressed.Invoke();
+            onButtonPressed?.Invoke();
         }
     }
 }

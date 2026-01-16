@@ -1,60 +1,64 @@
+using System;
 using System.Collections;
+using _Workdata.Script.player;
 using UnityEngine;
 using UnityEngine.Serialization;
 
-public class EnemyFieldOfView : MonoBehaviour
+namespace _Workdata.Script.enemy
 {
-    [Range(0f, 25f)] public float radius;
-    [Range(0, 180)] public float angle;
-
-    private GameObject _player;
-
-    [FormerlySerializedAs("targetMask")] [SerializeField]
-    private LayerMask playerMask;
-
-    [SerializeField] private LayerMask visionBlockMask;
-
-    public bool playerInVision;
-
-
-    void Start()
+    public class EnemyFieldOfView : MonoBehaviour
     {
-        _player = GameObject.FindGameObjectWithTag("Player");
-        StartCoroutine(FOVRoutine());
-    }
-    private void FieldOfViewCheck()
-    {
-        Collider[] rangeChecks = Physics.OverlapSphere(transform.position, radius, playerMask);
+        [Range(-25, 25)] public float radius;
+        [Range(0, 180)] public float angle;
 
-        if (rangeChecks.Length > 0)
+        private GameObject _player;
+
+        [FormerlySerializedAs("targetMask")] [SerializeField]
+        private LayerMask playerMask;
+
+        [SerializeField] private LayerMask visionBlockMask;
+
+        public bool playerInVision;
+
+
+        void Start()
         {
-            Transform target = _player.transform;
-            Vector3 targetDirection = (target.position - transform.position).normalized;
-
-            bool inAngle = Vector3.Angle(transform.forward, targetDirection) < angle / 2;
-            float distanceToEnemy = Vector3.Distance(transform.position, target.position);
-            bool blocked = Physics.Raycast(transform.position, targetDirection, distanceToEnemy, visionBlockMask);
-
-            if (inAngle && !blocked)
-            {
-                playerInVision = true;
-            }
-            else
-            { 
-                playerInVision = false;
-            }
-            
+            _player = FindFirstObjectByType<PlayerMovement>().gameObject;
+            StartCoroutine(FOVRoutine());
         }
-    }
-    private IEnumerator FOVRoutine()
-    {
-        float delay = 0.2f;
-        WaitForSeconds wait = new WaitForSeconds(delay);
+        private void FieldOfViewCheck()
         {
-            while (true)
+            Collider[] rangeChecks = Physics.OverlapSphere(transform.position, radius, playerMask);
+
+            if (rangeChecks.Length > 0)
             {
-                yield return wait;
-                FieldOfViewCheck();
+                Transform target = _player.transform;
+                Vector3 targetDirection = (target.position - transform.position).normalized;
+
+                bool inAngle = Vector3.Angle(transform.forward, targetDirection) < angle / 2;
+                float distanceToEnemy = Vector3.Distance(transform.position, target.position);
+                bool blocked = Physics.Raycast(transform.position, targetDirection, distanceToEnemy, visionBlockMask);
+
+                if (inAngle && !blocked)
+                {
+                    playerInVision = true;
+                }
+                else
+                { 
+                    playerInVision = false;
+                }
+            }
+        }
+        private IEnumerator FOVRoutine()
+        {
+            float delay = 0.2f;
+            WaitForSeconds wait = new WaitForSeconds(delay);
+            {
+                while (true)
+                {
+                    yield return wait;
+                    FieldOfViewCheck();
+                }
             }
         }
     }

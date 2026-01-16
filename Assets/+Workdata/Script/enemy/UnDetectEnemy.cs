@@ -1,20 +1,19 @@
 using System;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 public class UnDetectEnemy : MonoBehaviour
 {
     [SerializeField] private int lightTimer;
-    private Light enemyLight;
-
+    [SerializeField]private Material lightOnMtl;
+    [SerializeField]private Material lightOffMtl;
+    [SerializeField]private MeshRenderer headMesh;
+    
     public bool enemyLightInRange;
     private bool _lightFrameCheck = false;
     private float _lightTimeStamp;
 
-
-    void Start()
-    {
-        enemyLight = gameObject.GetComponent<Light>();
-    }
+    
 
     void Update()
     {
@@ -35,14 +34,14 @@ public class UnDetectEnemy : MonoBehaviour
 
     private void ActivateLight()
     {
-        enemyLight.enabled = true;
+        headMesh.materials[2] = lightOnMtl;
         _lightFrameCheck = true;
         _lightTimeStamp = Time.timeSinceLevelLoad;
     }
 
     private void DeactivateLight()
     {
-        enemyLight.enabled = false;
+        headMesh.materials[2] = lightOffMtl;
         _lightFrameCheck = false;
     }
 }
