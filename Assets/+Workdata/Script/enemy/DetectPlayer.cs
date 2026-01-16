@@ -1,4 +1,5 @@
 using System.Collections;
+using _Workdata.Script.enemy;
 using UnityEngine;
 using UnityEngine.Serialization;
 
@@ -36,7 +37,7 @@ public class DetectPlayer : MonoBehaviour
     }
 
     void FixedUpdate()
-    {
+    { 
         CheckForPlayerInVision();
     }
 
@@ -86,7 +87,8 @@ public class DetectPlayer : MonoBehaviour
 
     private void CorrectRotation()
     {
-        this.transform.rotation = body.rotation;
+        transform.rotation = Quaternion.Slerp(transform.rotation, body.rotation, rotationSpeed * Time.deltaTime);
+//        this.transform.rotation = body.rotation;
     }
 
     IEnumerator TimerRoutine()

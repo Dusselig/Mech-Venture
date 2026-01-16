@@ -1,50 +1,67 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Serialization;
 
 namespace _Workdata.Script.Interactions
 {
     public class PlayerInteraction : MonoBehaviour
     {
-        private bool _canPressE;
-        [SerializeField] private List<Terminal> terminalInRange = new List<Terminal>();
+        public bool canPressE;
+        [SerializeField] private List<Interactable> interactables = new List<Interactable>();
 
         void Start()
         {
-            _canPressE = true;
+            canPressE = true;
         }
-        
+
+        private void OnEnable()
+        {
+            PlayerInput.OnInteract += Interact;
+        }
+
+        private void OnDisable()
+        {
+            PlayerInput.OnInteract -= Interact;
+        }
+
         private void OnTriggerEnter(Collider other)
         {
-            Terminal terminal = other.GetComponent<Terminal>();
-            if (terminal != null)
+            Interactable interaction = other.GetComponent<Interactable>();
+            if (interaction != null)
             {
-                terminalInRange.Add(terminal);
-                terminal.gameObject.GetComponentInChildren<Canvas>().enabled = true;
+                interactables.Add(interaction);
+                
+                interaction.Selected();
             }
         }
         private void OnTriggerExit(Collider other)
         {
-            Terminal terminal = other.GetComponent<Terminal>();
-            if (terminal != null)
+            Interactable interaction = other.GetComponent<Interactable>();
+            if (interaction != null)
             {
-                terminalInRange.Remove(terminal);
-                terminal.gameObject.GetComponentInChildren<Canvas>().enabled = false;
+                interactables.Remove(interaction);
+                
+                interaction.Deselected();
             }
         }
+        
 
-        private void OnTriggerStay(Collider other)
+        private void Interact()
         {
-            if (Input.GetKeyDown(KeyCode.E) && terminalInRange.Count > 0 && _canPressE)
+            if (interactables.Count > 0 && canPressE)
             {
-                _canPressE = false;
-                terminalInRange[0].PressButton();
+                canPressE = false;
+                interactables[0].Interact();
+                interactables.RemoveAt(0);
                 Invoke(nameof(CanPress), 1);
             }
+            
         }
         private void CanPress()
         {
-            _canPressE = true;
+            canPressE = true;
         }
     }
 }
