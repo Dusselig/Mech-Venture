@@ -203,7 +203,7 @@ GameObject:
   - component: {fileID: 6215912874569942729}
   - component: {fileID: 3517029395915620169}
   - component: {fileID: 5546571464135038084}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: "\U0001F916Roy"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -300,7 +300,7 @@ MonoBehaviour:
   lightTimer: 4
   lightOnMtl: {fileID: 5105779426046059506, guid: cd8e42d40ba0a9a458d17d62fa80203a, type: 3}
   lightOffMtl: {fileID: 2100000, guid: 08f620b280902364c9f53cf4c11022ff, type: 2}
-  headMesh: {fileID: 0}
+  headMesh: {fileID: 5728057682387856231}
   enemyLightInRange: 0
 --- !u!1 &6260930454492345585
 GameObject:
@@ -313,7 +313,7 @@ GameObject:
   - component: {fileID: 1154210968462774322}
   - component: {fileID: 9178950188417780465}
   - component: {fileID: 6571773591518379735}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: "\u2699\uFE0FInteractable"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
