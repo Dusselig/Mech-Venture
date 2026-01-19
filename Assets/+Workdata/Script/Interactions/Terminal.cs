@@ -1,13 +1,11 @@
 using System.Collections;
 using UnityEngine;
-using UnityEngine.Events;
-using UnityEngine.Serialization;
 
 namespace _Workdata.Script.Interactions
 {
     public class Terminal : MonoBehaviour
     {
-        [SerializeField] private GameObject[] terminalItems;
+        [SerializeField]private GameObject[] terminalItems;
         [SerializeField]private float lightDelay;
         public void OnActivate()
         {
