@@ -284,8 +284,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   points:
   - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
   currentPointIndex: 0
 --- !u!114 &5546571464135038084
 MonoBehaviour:
