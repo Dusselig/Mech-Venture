@@ -8,13 +8,8 @@ namespace _Workdata.Script.Interactions
 {
     public class PlayerInteraction : MonoBehaviour
     {
-        public bool canPressE;
         [SerializeField] private List<Interactable> interactables = new List<Interactable>();
-
-        void Start()
-        {
-            canPressE = true;
-        }
+        
 
         private void OnEnable()
         {
@@ -50,18 +45,13 @@ namespace _Workdata.Script.Interactions
 
         private void Interact()
         {
-            if (interactables.Count > 0 && canPressE)
+            if (interactables.Count > 0)
             {
-                canPressE = false;
                 interactables[0].Interact();
                 interactables.RemoveAt(0);
-                Invoke(nameof(CanPress), 1);
             }
             
         }
-        private void CanPress()
-        {
-            canPressE = true;
-        }
+        
     }
 }
