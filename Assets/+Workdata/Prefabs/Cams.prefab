@@ -28,8 +28,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 267393108650349014}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.5735764, y: 0.000000012206316, z: -0.000000008546953, w: 0.8191521}
-  m_LocalPosition: {x: 2.3072615, y: 34.06747, z: -24.819988}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -1.3927388, y: 32.27747, z: 3.5700169}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -182,6 +182,7 @@ GameObject:
   - component: {fileID: 7056165555045305644}
   - component: {fileID: 5158202295539810887}
   - component: {fileID: 1504488912668999916}
+  - component: {fileID: 7950908940882845230}
   m_Layer: 0
   m_Name: PlayerCamSettings
   m_TagString: PlayerCam
@@ -279,6 +280,36 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Damping: 0
+--- !u!114 &7950908940882845230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 403847510588372865}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca7de3aefa901374ba29464584a3109a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CameraRadius: 0.4
+  Decollision:
+    Enabled: 1
+    ObstacleLayers:
+      serializedVersion: 2
+      m_Bits: 1281
+    UseFollowTarget:
+      Enabled: 1
+      YOffset: 30
+    Damping: 0.5
+    SmoothingTime: 0
+  TerrainResolution:
+    Enabled: 0
+    TerrainLayers:
+      serializedVersion: 2
+      m_Bits: 1
+    MaximumRaycast: 10
+    Damping: 0.5
 --- !u!1 &3407166331214910844
 GameObject:
   m_ObjectHideFlags: 0
