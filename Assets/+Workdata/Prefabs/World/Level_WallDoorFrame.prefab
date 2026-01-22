@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3249833407918102606}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Level_WallDoorFrame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24,11 +24,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 14835305566185287}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 15, y: 0, z: 20.5}
   m_LocalScale: {x: 100, y: 100, z: 100}
   m_ConstrainProportionsScale: 1
   m_Children:
+  - {fileID: 5044600306630700459}
   - {fileID: 1735559742814469248}
   - {fileID: 1812460822168808240}
   - {fileID: 2315322219204013670}
@@ -164,7 +165,7 @@ GameObject:
   - component: {fileID: 1735559742814469248}
   - component: {fileID: 2049118329451934247}
   - component: {fileID: 2776527059049088075}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Level_WallDoor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -249,7 +250,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3153060914999207354}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: DoorL_b
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -271,7 +272,7 @@ Transform:
   m_Children:
   - {fileID: 2353179073770378684}
   m_Father: {fileID: 3142599996145434021}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -1.9828863e-22, y: 1.6113945e-21, z: -3.7915164e-22}
 --- !u!1 &998268754861113183
 GameObject:
   m_ObjectHideFlags: 0
@@ -281,7 +282,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4601242942394135755}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Level_Door_arm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -303,7 +304,7 @@ Transform:
   m_Children:
   - {fileID: 1820155403352000765}
   m_Father: {fileID: 8241219422551230212}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -89.98021, y: 0, z: 0}
 --- !u!1 &1388281775154929037
 GameObject:
   m_ObjectHideFlags: 0
@@ -313,7 +314,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8149634183235070717}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: DoorR_c
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -335,7 +336,7 @@ Transform:
   m_Children:
   - {fileID: 4388465968244600687}
   m_Father: {fileID: 7159411959505711993}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -1.9828863e-22, y: 1.6113945e-21, z: -3.7915164e-22}
 --- !u!1 &1961293826582268150
 GameObject:
   m_ObjectHideFlags: 0
@@ -345,7 +346,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7159411959505711993}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: DoorR_b
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -367,7 +368,7 @@ Transform:
   m_Children:
   - {fileID: 8149634183235070717}
   m_Father: {fileID: 7242286615159034510}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -1.9828863e-22, y: 1.6113945e-21, z: -3.7915164e-22}
 --- !u!1 &2602912372199592428
 GameObject:
   m_ObjectHideFlags: 0
@@ -486,7 +487,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7242286615159034510}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: DoorR_a
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -508,7 +509,7 @@ Transform:
   m_Children:
   - {fileID: 7159411959505711993}
   m_Father: {fileID: 1820155403352000765}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -1.9864732e-22, y: 6.31022e-12, z: 6.5137756e-12}
 --- !u!1 &4264349240551073783
 GameObject:
   m_ObjectHideFlags: 0
@@ -518,7 +519,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1820155403352000765}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Root
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -541,7 +542,7 @@ Transform:
   - {fileID: 3142599996145434021}
   - {fileID: 7242286615159034510}
   m_Father: {fileID: 4601242942394135755}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 90, z: 0}
 --- !u!1 &6188353538081682211
 GameObject:
   m_ObjectHideFlags: 0
@@ -551,7 +552,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8241219422551230212}
-  m_Layer: 0
+  - component: {fileID: 6837932655278092377}
+  m_Layer: 8
   m_Name: Level_Door
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -576,6 +578,28 @@ Transform:
   - {fileID: 8060801984926680433}
   m_Father: {fileID: 3249833407918102606}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!95 &6837932655278092377
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6188353538081682211}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 3e2e0a59769ef5a499ba1911d0155b5e, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &6318741854782850147
 GameObject:
   m_ObjectHideFlags: 0
@@ -585,7 +609,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3142599996145434021}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: DoorL_a
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -607,7 +631,7 @@ Transform:
   m_Children:
   - {fileID: 3153060914999207354}
   m_Father: {fileID: 1820155403352000765}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -1.9864732e-22, y: 6.31022e-12, z: 6.5137756e-12}
 --- !u!1 &6868078244740585629
 GameObject:
   m_ObjectHideFlags: 0
@@ -726,7 +750,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4388465968244600687}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: DoorR_c_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -757,7 +781,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2353179073770378684}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: DoorL_c
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -779,7 +803,7 @@ Transform:
   m_Children:
   - {fileID: 8560677971307614866}
   m_Father: {fileID: 3153060914999207354}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -1.9828863e-22, y: 1.6113945e-21, z: -3.7915164e-22}
 --- !u!1 &8407457387796712772
 GameObject:
   m_ObjectHideFlags: 0
@@ -789,7 +813,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8560677971307614866}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: DoorL_c_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -811,6 +835,114 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2353179073770378684}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8752321624377354066
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5044600306630700459}
+  - component: {fileID: 1495607431997117236}
+  - component: {fileID: 6728798968705937648}
+  - component: {fileID: 8745192306219077885}
+  m_Layer: 8
+  m_Name: CamCollider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5044600306630700459
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8752321624377354066}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.003, y: 0, z: -0.056}
+  m_LocalScale: {x: 0.09999999, y: 0.099999994, z: 0.09999999}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 3249833407918102606}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &1495607431997117236
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8752321624377354066}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &6728798968705937648
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8752321624377354066}
+  m_Enabled: 0
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &8745192306219077885
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8752321624377354066}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 448
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.4358557, y: 2.4275205, z: 1.4068409}
+  m_Center: {x: -0.04501829, y: 1.1778916, z: -0.20342043}
 --- !u!1 &8871631779733622962
 GameObject:
   m_ObjectHideFlags: 0
@@ -821,7 +953,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1028110953571744988}
   - component: {fileID: 1779914132647007901}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Level_Door
   m_TagString: Untagged
   m_Icon: {fileID: 0}
