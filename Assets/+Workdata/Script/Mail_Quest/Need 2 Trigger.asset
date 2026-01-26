@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 69007b067f2bf034a842ce4b2121a625, type: 3}
-  m_Name: Door2
+  m_Name: Need 2 Trigger
   m_EditorClassIdentifier: 
-  goalDescription: Kill the Target
-  currentAmount: 0
-  requiredAmount: 1
-  isCompleted: 0
+  goalDescription: Need 2 Trigger
+  currentAmount: 17
+  requiredAmount: 2
+  isCompleted: 1

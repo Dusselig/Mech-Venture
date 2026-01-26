@@ -17,4 +17,5 @@ MonoBehaviour:
     any gap, so don\u2019t rush. Remember, the containers are massive, they'll obscure
     anyone behind them . Take your time, observe before moving into open spaces,
     and favor side routes over the obvious path to the hall\u2019s end.  \r\n\r\n\n"
-  goals: []
+  goals:
+  - {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}

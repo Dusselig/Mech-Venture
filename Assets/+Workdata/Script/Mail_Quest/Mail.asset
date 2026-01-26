@@ -23,4 +23,5 @@ MonoBehaviour:
     forward.\r\nOne more thing. We don\u2019t have exact numbers on guard patrols
     at night.\r\nUse the darkness to your advantage. Your night vision radar should
     help you get your bearings. So  don't worry it won\u2019t give you away.\r\n"
-  goals: []
+  goals:
+  - {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}
