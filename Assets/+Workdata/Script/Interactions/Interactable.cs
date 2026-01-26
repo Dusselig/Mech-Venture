@@ -10,6 +10,7 @@ public class Interactable : MonoBehaviour
    public void Interact()
    {
       onInteracted.Invoke();
+      print("interacted");
    }
 
    public void Selected()
