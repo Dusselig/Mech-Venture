@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22c0980647284df4d9657b5cdddd907c, type: 3}
+  m_Name: Mail2
+  m_EditorClassIdentifier: 
+  questName: Activate a terminal
+  description: "You\u2019re coming up on a gate between sections. If it\u2019s locked,
+    check the side rooms. There should be a terminal handling access control for
+    this area. Disable it and the security system should go down, opening the gate.You
+    shouldn\u2019t run into too many guards out here yet  but don\u2019t get cocky.\r\n"
+  goals:
+  - {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}

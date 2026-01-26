@@ -11,13 +11,13 @@ public class CamRide : MonoBehaviour
     
     [SerializeField]private float camTargetDelay;
     
-    private CinemachineCamera cam;
-    private CinemachineCamera camRideCamera;
+    [SerializeField]private CinemachineCamera cam;
+    [SerializeField]private CinemachineCamera camRideCamera;
 
-    private void Start()
+    private void Awake()
     {
-        cam = GameObject.FindWithTag("PlayerCam").GetComponent<CinemachineCamera>();
-        camRideCamera = GameObject.FindWithTag("CinematicCam").GetComponent<CinemachineCamera>();
+        //cam = GameObject.FindWithTag("PlayerCam").GetComponent<CinemachineCamera>();
+        //camRideCamera = GameObject.FindWithTag("CinematicCam").GetComponent<CinemachineCamera>();
         camRideCamera.GameObject().SetActive(false);
     }
     

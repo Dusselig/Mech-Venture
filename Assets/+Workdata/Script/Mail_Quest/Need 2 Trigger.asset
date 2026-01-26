@@ -9,10 +9,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 22c0980647284df4d9657b5cdddd907c, type: 3}
-  m_Name: Quest_1
+  m_Script: {fileID: 11500000, guid: 69007b067f2bf034a842ce4b2121a625, type: 3}
+  m_Name: Need 2 Trigger
   m_EditorClassIdentifier: 
-  questName: Go to the Next Room
-  description: Stay out of the line of vision of enemy forces!
-  goals:
-  - {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}
+  goalDescription: Need 2 Trigger
+  currentAmount: 17
+  requiredAmount: 2
+  isCompleted: 1

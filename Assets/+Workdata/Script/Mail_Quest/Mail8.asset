@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22c0980647284df4d9657b5cdddd907c, type: 3}
+  m_Name: Mail8
+  m_EditorClassIdentifier: 
+  questName: ' reach a terminal that unlocks the final section
+
+'
+  description: "Good, up ahead there\u2019s another lighting system you can access.
+    If you see it, use it to help navigate through this area.\r\nWe\u2019re almost
+    there. Behind this room should be the final access point, though you might need
+    to unlock the door again. Stay focused  don\u2019t lose your grip. You\u2019ve
+    got this.\r\n"
+  goals:
+  - {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}

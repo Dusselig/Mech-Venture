@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22c0980647284df4d9657b5cdddd907c, type: 3}
+  m_Name: Mail4
+  m_EditorClassIdentifier: 
+  questName: eliminate Roy
+  description: "This approach should let you get past most of the guards in this
+    area. If you really can\u2019t avoid them, try to sneak up from behind and take
+    them out quickly.\r\nJust be careful  these machines are heavy. Once they\u2019re
+    down, they can block narrow paths and limit your movement. Take out only the
+    enemies directly in your way.\r\nDon\u2019t rush it. Stay calm. We need to do
+    this smart. Taking your time is better than pushing forward too fast.\r\n\n"
+  goals:
+  - {fileID: 11400000, guid: 2a9bef84881ddbb4b88ec5f592851a06, type: 2}

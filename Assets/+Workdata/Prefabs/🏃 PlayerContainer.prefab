@@ -491,7 +491,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8e1c1266d94ddea43995f4bcef8a978f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  radius: 20
+  radius: 10.6
   angle: 80
   enemies: []
   enemyMask:

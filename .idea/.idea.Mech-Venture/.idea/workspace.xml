@@ -6,6 +6,14 @@
   <component name="ChangeListManager">
     <list default="true" id="ed817f4f-be68-4f8a-ad9d-dc552a20d6b6" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Mech-Venture/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Mech-Venture/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Scenes/MainLevel_1.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Scenes/MainLevel_1.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Script/Mail_Quest/Door1.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Script/Mail_Quest/Door1.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Script/Mail_Quest/Door2.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Script/Mail_Quest/Door2.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Script/Mail_Quest/Mail.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Script/Mail_Quest/Mail.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Script/Mail_Quest/Mail3.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Script/Mail_Quest/Mail3.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/+Workdata/Script/Mail_Quest/Mail4.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/+Workdata/Script/Mail_Quest/Mail4.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -105,6 +113,14 @@
       <workItem from="1768292980103" duration="761000" />
       <workItem from="1768573492432" duration="247000" />
       <workItem from="1768985017603" duration="385000" />
+      <workItem from="1769170273817" duration="12000" />
+      <workItem from="1769172599577" duration="205000" />
+      <workItem from="1769172878034" duration="74000" />
+      <workItem from="1769173118421" duration="1022000" />
+      <workItem from="1769179202954" duration="436000" />
+      <workItem from="1769179875319" duration="728000" />
+      <workItem from="1769425869979" duration="18000" />
+      <workItem from="1769434033879" duration="745000" />
     </task>
     <servers />
   </component>
