@@ -13,15 +13,8 @@ MonoBehaviour:
   m_Name: Mail
   m_EditorClassIdentifier: 
   questName: Enter the facility
-  description: "Listen, Nathan. We don\u2019t have much time.\r\nTomorrow, the schematic
-    blueprints will be moved. To protect them from hackers, they\u2019re stored on
-    an offline server inside the warehouse. That means you\u2019ll have to get there
-    and download them manually.\r\nOnce you\u2019re inside, try not to get spotted.
-    We\u2019re counting on you. You\u2019re our only shot.\r\nStay quiet.\r\nFirst,
-    head to the next room. I have a rough layout of the warehouse complex and I\u2019ll
-    try to guide you as best as I can. Make sure to check my updates as you move
-    forward.\r\nOne more thing. We don\u2019t have exact numbers on guard patrols
-    at night.\r\nUse the darkness to your advantage. Your night vision radar should
-    help you get your bearings. So  don't worry it won\u2019t give you away.\r\n"
+  description: " Hallo Nathan this is Commander Isaac: first make yourself family
+    with the controls of this thing. \r\nTry moving with (wasd) and look around with
+    (your mouse) once you're ready head to the next room to enter the facility. \r\n"
   goals:
   - {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}

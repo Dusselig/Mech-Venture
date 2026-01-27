@@ -13,13 +13,9 @@ MonoBehaviour:
   m_Name: Mail5
   m_EditorClassIdentifier: 
   questName: 'Reach the next terminal '
-  description: "All right, this next room is a bit larger than the previous ones,
-    so expect more Royce units. Don\u2019t worry  take it slow.\r\nUse your enemy
-    detection system to get a better sense of the space. The highlighting should
-    help you read their patrol paths and plan your movement. You should be able to
-    slip past most of them that way.\r\nThere\u2019s another main gate ahead. Like
-    before, there should be a terminal somewhere controlling access, but reaching
-    it won\u2019t be as easy this time.\r\nStay focused. I\u2019m counting on you,
-    you\u2019ve got this\r\n"
+  description: "This next room is larger, so expect more Roy units.\nUse your red
+    detection marker by getting close to enemies to read patrol paths and plan your
+    movement.\nThere\u2019s another gate ahead, controlled by a terminal, but reaching
+    it won\u2019t be easy.\n"
   goals:
   - {fileID: 11400000, guid: 2a9bef84881ddbb4b88ec5f592851a06, type: 2}

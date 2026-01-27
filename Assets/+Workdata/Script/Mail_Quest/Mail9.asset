@@ -14,14 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   questName: '   Reach the central terminal '
   description: "Okay, Nathan. This is it  the final room. I won\u2019t lie, getting
-    through this won\u2019t be easy.\r\nThere might be a way to access the full lighting
-    in here, but I don\u2019t know exactly where the access point is. If it\u2019s
-    there, the approach should be the same as before.\r\nThe schematics terminal
-    should be somewhere near the center of the room. Expect a lot of guards  more
-    than before. Take it slow. We\u2019re too close to mess this up now.\r\nOnce
-    you access the schematics, they\u2019ll upload directly to me. After that\u2026
-    you know the plan. Activate the remote charges and bring the place down. They
-    lose the blueprints, we keep a copy.\r\nIf this works, it might finally give
-    us a way out of this hell. Don\u2019t give up now.\r\n\r\n\r\n"
+    through this won\u2019t be easy.\r\n But there may be a way to access full lighting.
+    If you find it, use the same approach as before.\nThe schematics terminal should
+    be near the center but Expect heavy guard presence.\n"
   goals:
   - {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}

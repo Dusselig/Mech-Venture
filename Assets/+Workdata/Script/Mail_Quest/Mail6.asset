@@ -13,15 +13,9 @@ MonoBehaviour:
   m_Name: Mail6
   m_EditorClassIdentifier: 
   questName: reach the end of the next room
-  description: "I\u2019ve got some bad news. This next room is significantly larger
-    and more heavily guarded.\r\nThat said, I might have an idea. Check for a terminal
-    near the entrance. It should give you access to the room\u2019s lighting system.
-    Activating a few lanterns could help you read the enemies\u2019 patrol routes.\r\nDon\u2019t
-    worry  the Royce units won\u2019t notice it. They\u2019re fully AI-controlled
-    and follow strict routines. I\u2019ve worked with systems like this before.\r\nThe
-    company could have invested in smarter models, but they didn\u2019t. Their focus
-    is on basic security. These bots only care about detecting unregistered intruders
-    in their access system  environmental changes like this just aren\u2019t part
-    of their concern.\r\n"
+  description: "I\u2019ve got some bad news. This next room is larger and more heavily
+    guarded.\nThat said, I might have an idea, check for a terminal near the entrance
+    to access the lighting system.\nActivating a few lanterns should help you read
+    enemy patrols."
   goals:
   - {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}

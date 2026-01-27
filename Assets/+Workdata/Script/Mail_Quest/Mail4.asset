@@ -12,12 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22c0980647284df4d9657b5cdddd907c, type: 3}
   m_Name: Mail4
   m_EditorClassIdentifier: 
-  questName: eliminate Roy
-  description: "This approach should let you get past most of the guards in this
-    area. If you really can\u2019t avoid them, try to sneak up from behind and take
-    them out quickly.\r\nJust be careful  these machines are heavy. Once they\u2019re
-    down, they can block narrow paths and limit your movement. Take out only the
-    enemies directly in your way.\r\nDon\u2019t rush it. Stay calm. We need to do
-    this smart. Taking your time is better than pushing forward too fast.\r\n\n"
+  questName: eliminate a Roy
+  description: "Now, you won\u2019t be able to avoid the guards forever.\nIt\u2019s
+    better to take them out.\nApproach a guard from behind and press E, but be careful
+    not to block your path."
   goals:
   - {fileID: 11400000, guid: 2a9bef84881ddbb4b88ec5f592851a06, type: 2}
