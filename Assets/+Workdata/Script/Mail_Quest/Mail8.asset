@@ -15,10 +15,10 @@ MonoBehaviour:
   questName: ' reach a terminal that unlocks the final section
 
 '
-  description: "Good, up ahead there\u2019s another lighting system you can access.
-    If you see it, use it to help navigate through this area.\r\nWe\u2019re almost
-    there. Behind this room should be the final access point, though you might need
-    to unlock the door again. Stay focused  don\u2019t lose your grip. You\u2019ve
-    got this.\r\n"
+  description: 'Up ahead is another lighting system. Use it to help navigate the
+    area.
+
+    Your almost there. Behind this room is the final access point, though
+    you may need to unlock the Gates first again.'
   goals:
   - {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}

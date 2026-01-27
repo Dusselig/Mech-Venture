@@ -13,11 +13,7 @@ MonoBehaviour:
   m_Name: Mail7
   m_EditorClassIdentifier: 
   questName: ' choose between two paths'
-  description: "All right, up next you\u2019ll come to a split in the path. I\u2019m
-    not exactly sure which one is the right way, but both should eventually lead
-    to the blueprint terminal.\r\nIt\u2019s hard to say which path might be tougher
-    or where you\u2019ll run into more guards along the way. This one\u2019s really
-    up to you.\r\nIf I were in your shoes, I wouldn\u2019t spend too much time overthinking
-    it just keep moving forward and stay aware of your surroundings.\r\n"
+  description: "All right, Up next is a split in the path. I\u2019m not sure which
+    way is best, but both lead to the blueprint terminal. "
   goals:
   - {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}
