@@ -13,9 +13,8 @@ MonoBehaviour:
   m_Name: Mail2
   m_EditorClassIdentifier: 
   questName: Activate a terminal
-  description: "You\u2019re coming up on a gate between sections. If it\u2019s locked,
-    check the side rooms. There should be a terminal handling access control for
-    this area. Disable it and the security system should go down, opening the gate.You
-    shouldn\u2019t run into too many guards out here yet  but don\u2019t get cocky.\r\n"
+  description: "You\u2019re approaching a gate between sections.\nIf it\u2019s locked,
+    check the side rooms.\nThere should be an access terminal nearby.\nDisable it
+    to shut down security and open the gate."
   goals:
   - {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}
