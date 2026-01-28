@@ -103565,6 +103565,30 @@ PrefabInstance:
       propertyPath: m_Name
       value: "\U0001F3C3 PlayerContainer"
       objectReference: {fileID: 0}
+    - target: {fileID: 7366858426931516515, guid: 7d08d3fe21f66694dadad5cdee1182ff, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.002499999
+      objectReference: {fileID: 0}
+    - target: {fileID: 7366858426931516515, guid: 7d08d3fe21f66694dadad5cdee1182ff, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.012499998
+      objectReference: {fileID: 0}
+    - target: {fileID: 7366858426931516515, guid: 7d08d3fe21f66694dadad5cdee1182ff, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.013099989
+      objectReference: {fileID: 0}
+    - target: {fileID: 8145682022406972846, guid: 7d08d3fe21f66694dadad5cdee1182ff, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.002499999
+      objectReference: {fileID: 0}
+    - target: {fileID: 8145682022406972846, guid: 7d08d3fe21f66694dadad5cdee1182ff, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.012499998
+      objectReference: {fileID: 0}
+    - target: {fileID: 8145682022406972846, guid: 7d08d3fe21f66694dadad5cdee1182ff, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.01309999
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
