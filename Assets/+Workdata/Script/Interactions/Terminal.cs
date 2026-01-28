@@ -7,6 +7,7 @@ namespace _Workdata.Script.Interactions
     {
         [SerializeField]private GameObject[] terminalItems;
         [SerializeField]private float lightDelay;
+        [SerializeField]private AudioSource lightSound;
         public void OnActivate()
         {
             StartCoroutine(nameof(Switch));
@@ -16,6 +17,7 @@ namespace _Workdata.Script.Interactions
         {
             foreach (GameObject terminalItem in terminalItems)
             {
+                lightSound.Play();
                 if (terminalItem.activeInHierarchy)
                 {
                     terminalItem.SetActive(false);

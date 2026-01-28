@@ -16,6 +16,8 @@ public class DetectPlayer : MonoBehaviour
     private float _timer;
     [SerializeField] private float timeUntilEnemyShoots;
     
+    [SerializeField]private AudioSource playerDetectedSound;
+    
     private InGamePanelManager _inGamePanelManager;
     private EnemyPathfinding _enemyPathfinding;
 
@@ -51,8 +53,8 @@ public class DetectPlayer : MonoBehaviour
             if (!_timerCoroutine)
             {
                 _timerCoroutine = true;
-                SoundManager.instance.PlaySound3D("DetectPlayer", this.transform.position);
-                Debug.Log("location " + this.transform.position);
+                playerDetectedSound.Play();
+                //SoundManager.instance.PlaySound3D("DetectPlayer", this.transform.position);
             }
 
             if (_timer >= timeUntilEnemyShoots && _timerCoroutine)
