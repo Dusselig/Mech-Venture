@@ -60,7 +60,7 @@ public class DetectPlayer : MonoBehaviour
             if (_timer >= timeUntilEnemyShoots && _timerCoroutine)
             {
                 Debug.Log("You Died");
-                _inGamePanelManager.OpenLosePanel();
+                _inGamePanelManager.OpenLose();
             }
         }
         else

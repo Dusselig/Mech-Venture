@@ -7,32 +7,64 @@ public class InGamePanelManager : MonoBehaviour
 {
     [SerializeField] private GameObject takedownPanel;
     [SerializeField] private GameObject inGameUIPanel;
+    
+    [SerializeField] private GameObject settingsPanel;
+
+    public static InGamePanelManager Instance { get; private set; }
+
+    void Awake()
+    {
+        if (Instance == null)
+        {
+            Instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+    }
+    
     void Start()
     {
         takedownPanel.SetActive(false);
         inGameUIPanel.SetActive(true);
+        settingsPanel.SetActive(false);
     }
 
+    public void SettingsPanel()
+    {
+        if (settingsPanel.activeInHierarchy)
+        {
+            settingsPanel.SetActive(false);
+            OpenInGameUIPanel();
+        }
+        else
+        {
+            settingsPanel.SetActive(true);
+            CloseInGameUIPanel();
+        }
+    }
     public void OpenWin()
     {
         SceneManager.LoadScene("WinScene");
     }
-    
     public void OpenTakedownPanel()
     {
         takedownPanel.SetActive(true);
     }
-
     public void CloseTakedownPanel()
     {
         takedownPanel.SetActive(false);
     }
-
-    public void OpenLosePanel()
+    public void OpenLose()
     {
         SceneManager.LoadScene("LoseScene");
     }
-    
+    public void MainMenu()
+    {
+        SceneManager.LoadScene("MainMenu");
+    }
     public void RestartLevel()
     {
         if (SceneManager.GetActiveScene().buildIndex == 1)
@@ -46,12 +78,10 @@ public class InGamePanelManager : MonoBehaviour
             SceneManager.LoadScene("MainLevel_1");
         }
     }
-
     public void OpenInGameUIPanel()
     {
         inGameUIPanel.SetActive(true);
     }
-
     public void CloseInGameUIPanel()
     {
         inGameUIPanel.SetActive(false);

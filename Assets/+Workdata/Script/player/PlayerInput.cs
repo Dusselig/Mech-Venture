@@ -8,6 +8,7 @@ public class PlayerInput : MonoBehaviour
     private InputSystem_Actions _inputActions;
     private InputAction _moveAction;
     private InputAction _interactAction;
+    private InputAction _settingsAction;
     private Vector2 _moveInput;
     
     public Vector2 MoveInput => _moveInput;
@@ -17,6 +18,7 @@ public class PlayerInput : MonoBehaviour
         _inputActions = new InputSystem_Actions();
         _moveAction = _inputActions.Player.Move;
         _interactAction = _inputActions.Player.Interact;
+        _settingsAction = _inputActions.Player.Settings;
     }
     private void FixedUpdate()
     {
@@ -27,8 +29,8 @@ public class PlayerInput : MonoBehaviour
         EnableInput();
         _moveAction.performed += MovementInput;
         _moveAction.canceled += MovementInput;
-        
-        
+
+        _settingsAction.performed += SettingsInput;
         _interactAction.performed += InteractInput;
         
     }
@@ -37,7 +39,9 @@ public class PlayerInput : MonoBehaviour
         DisableInput();
         _moveAction.performed -= MovementInput;
         _moveAction.canceled -= MovementInput;
-        
+
+
+        _settingsAction.performed -= SettingsInput;
         _interactAction.performed -= InteractInput;
     }
     private void MovementInput(InputAction.CallbackContext context)
@@ -47,6 +51,11 @@ public class PlayerInput : MonoBehaviour
     private void InteractInput(InputAction.CallbackContext context)
     {
         OnInteract?.Invoke();
+    }
+
+    private void SettingsInput(InputAction.CallbackContext context)
+    {
+        InGamePanelManager.Instance.SettingsPanel();
     }
 
     #region public
