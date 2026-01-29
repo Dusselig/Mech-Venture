@@ -1,39 +1,23 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using static UnityEngine.SceneManagement.SceneManager;
 
 public class InGamePanelManager : MonoBehaviour
 {
-    [SerializeField] private GameObject losePanel;
-    [SerializeField] private GameObject winPanel;
     [SerializeField] private GameObject takedownPanel;
     [SerializeField] private GameObject inGameUIPanel;
-    [SerializeField] private Button closeLosePanelButton;
-    [SerializeField] private Button closeWinPanelButton;
     void Start()
     {
-        losePanel.SetActive(false);
-        winPanel.SetActive(false);
         takedownPanel.SetActive(false);
         inGameUIPanel.SetActive(true);
-        closeLosePanelButton.onClick.AddListener(RestartLevel);
-        closeWinPanelButton.onClick.AddListener(RestartLevel);
     }
 
-    public void OpenWinPanel()
+    public void OpenWin()
     {
-        Time.timeScale = 0f;
-        winPanel.SetActive(true);
-        takedownPanel.SetActive(false);
-        inGameUIPanel.SetActive(false);
+        SceneManager.LoadScene("WinScene");
     }
-
-    public void CloseWinPanel()
-    {
-        Time.timeScale = 1f;
-        winPanel.SetActive(false);
-    }
-
+    
     public void OpenTakedownPanel()
     {
         takedownPanel.SetActive(true);
@@ -46,23 +30,21 @@ public class InGamePanelManager : MonoBehaviour
 
     public void OpenLosePanel()
     {
-        losePanel.SetActive(true);
-        takedownPanel.SetActive(false);
-        inGameUIPanel.SetActive(false);
-        Time.timeScale = 0f;
-    }
-
-    public void CloseLosePanel()
-    {
-        losePanel.SetActive(false);
-        Time.timeScale = 1f;
+        SceneManager.LoadScene("LoseScene");
     }
     
     public void RestartLevel()
-    { 
-        Time.timeScale = 1f;
-        Scene currentScene = SceneManager.GetActiveScene();
-        SceneManager.LoadScene(currentScene.name);
+    {
+        if (SceneManager.GetActiveScene().buildIndex == 1)
+        {
+            Time.timeScale = 1f;
+            Scene currentScene = GetActiveScene();
+            LoadScene(currentScene.name);
+        }
+        else
+        {
+            SceneManager.LoadScene("MainLevel_1");
+        }
     }
 
     public void OpenInGameUIPanel()
