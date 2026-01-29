@@ -10,7 +10,7 @@ public class Win : MonoBehaviour
         winConditionCount++;
         if (winConditionCount >= winCondition)
         {
-            inGamePanelManager.OpenWinPanel();
+            inGamePanelManager.OpenWin();
         }
     }
 }
