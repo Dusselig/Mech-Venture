@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22c0980647284df4d9657b5cdddd907c, type: 3}
   m_Name: Mail3
   m_EditorClassIdentifier: 
-  questName: Head to the next room
+  questName: Traverse the next 2 rooms
   description: 'Good Focus on the container layout now. Pay close attention to potential
     guard positions, and especially between gaps, and navigate to the end of this
     section.

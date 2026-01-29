@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Mail
   m_EditorClassIdentifier: 
   questName: Enter the facility
-  description: " Hallo Nathan this is Commander Isaac: first make yourself family
+  description: " Hallo Nathan this is Commander Isaac: first familiarize yourself
     with the controls of this thing. \r\nTry moving with (wasd) and look around with
     (your mouse) once you're ready head to the next room to enter the facility. \r\n"
   goals:

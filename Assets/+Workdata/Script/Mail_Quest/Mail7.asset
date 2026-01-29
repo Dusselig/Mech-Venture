@@ -12,8 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22c0980647284df4d9657b5cdddd907c, type: 3}
   m_Name: Mail7
   m_EditorClassIdentifier: 
-  questName: ' choose between two paths'
-  description: "All right, Up next is a split in the path. I\u2019m not sure which
-    way is best, but both lead to the blueprint terminal. "
+  questName: reach the end of the next room
+  description: "I\u2019ve got some bad news. This next room is larger and more heavily
+    guarded.\nThat said, I might have an idea, check for a terminal near the entrance
+    to access the lighting system.\nActivating a few lanterns should help you read
+    enemy patrols."
   goals:
   - {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}

@@ -79320,7 +79320,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9712680e4cc7f9d4c84f4cabbdcd13ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  questGoal: {fileID: 11400000, guid: 2a9bef84881ddbb4b88ec5f592851a06, type: 2}
+  questGoal: {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}
   mail: {fileID: 11400000, guid: aa58c48d31e3d52478b2ab71ba78a3a6, type: 2}
   _triggerActive: 0
 --- !u!1001 &1408480480
@@ -114539,8 +114539,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15f01dc879539f340ab5c16e659ed757, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  questGoal: {fileID: 11400000, guid: 2a9bef84881ddbb4b88ec5f592851a06, type: 2}
-  mail: {fileID: 11400000, guid: aa58c48d31e3d52478b2ab71ba78a3a6, type: 2}
+  questGoal: {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}
+  mail: {fileID: 11400000, guid: 76cf11ecb627dd6458155a0f8e6cd581, type: 2}
   _triggerActive: 0
 --- !u!65 &1993081732
 BoxCollider:
@@ -124793,6 +124793,34 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3192639062678500828, guid: e461ad366ad1dec4cbf687799c7f430d, type: 3}
+      propertyPath: allQuests.Array.size
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 3192639062678500828, guid: e461ad366ad1dec4cbf687799c7f430d, type: 3}
+      propertyPath: 'allQuests.Array.data[4]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 76cf11ecb627dd6458155a0f8e6cd581, type: 2}
+    - target: {fileID: 3192639062678500828, guid: e461ad366ad1dec4cbf687799c7f430d, type: 3}
+      propertyPath: 'allQuests.Array.data[5]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 5ca86118be092214ba5c26474a7bb92f, type: 2}
+    - target: {fileID: 3192639062678500828, guid: e461ad366ad1dec4cbf687799c7f430d, type: 3}
+      propertyPath: 'allQuests.Array.data[6]'
+      value: 
+      objectReference: {fileID: 11400000, guid: f73703e8885fe444a961dcbec0e3159a, type: 2}
+    - target: {fileID: 3192639062678500828, guid: e461ad366ad1dec4cbf687799c7f430d, type: 3}
+      propertyPath: 'allQuests.Array.data[7]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 908dc423fde886746aa801b360356bf0, type: 2}
+    - target: {fileID: 3192639062678500828, guid: e461ad366ad1dec4cbf687799c7f430d, type: 3}
+      propertyPath: 'allQuests.Array.data[8]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 6d0dacedc0597614299ab8ff62dfd1d7, type: 2}
+    - target: {fileID: 3192639062678500828, guid: e461ad366ad1dec4cbf687799c7f430d, type: 3}
+      propertyPath: 'allQuests.Array.data[9]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 09f8d75d3a1b74a48bb81bcf05cf679a, type: 2}
     - target: {fileID: 8232495512013648365, guid: e461ad366ad1dec4cbf687799c7f430d, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
