@@ -15,4 +15,4 @@ MonoBehaviour:
   questName: open the gate to proceed
   description: 'Good you have clearance now , try opening up the gate. '
   goals:
-  - {fileID: 11400000, guid: 2a9bef84881ddbb4b88ec5f592851a06, type: 2}
+  - {fileID: 11400000, guid: 5b290cb4914d6b94aae18a2505be0d8f, type: 2}
