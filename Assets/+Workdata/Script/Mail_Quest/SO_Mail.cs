@@ -9,6 +9,8 @@ public class SO_Mail : ScriptableObject
     [TextArea] public string description;
     public List<SO_QuestGoal> goals;
     
+    
+    
     public void Initialize()
     {
         foreach (var goal in goals)
@@ -32,6 +34,7 @@ public class SO_Mail : ScriptableObject
 
         if (allGoalsComplete)
         {
+            MailManager.Instance._newMailSignalActive();
             MailManager.Instance.CompleteQuest(this);
         }
     }

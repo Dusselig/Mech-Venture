@@ -8,10 +8,11 @@ public class MailManager : MonoBehaviour
 {
     [SerializeField] private Button mailButton;
     [SerializeField] private GameObject mailPanel;
-
+    [SerializeField] private GameObject newMailSignal;
     private void Start()
     {
         mailPanel.SetActive(false);
+        newMailSignal.SetActive(false);
         mailButton.onClick.AddListener(OnPressMailButton);
     }
     
@@ -20,6 +21,7 @@ public class MailManager : MonoBehaviour
         if (mailPanel.activeInHierarchy == false)
         {
             mailPanel.SetActive(true);
+            newMailSignal.SetActive(false);
         }
         else if (mailPanel.activeInHierarchy)
         {
@@ -89,5 +91,10 @@ public class MailManager : MonoBehaviour
             StartQuest(allQuests[0 + currentQuest]);
             currentQuest++;
         }
+    }
+
+    public void _newMailSignalActive()
+    {
+        newMailSignal.SetActive(true);
     }
 }
