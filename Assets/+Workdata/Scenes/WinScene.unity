@@ -17106,6 +17106,18 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -66.7
       objectReference: {fileID: 0}
+    - target: {fileID: 1465821135764831937, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8968f07c21f1a6f468ca0728493075e9, type: 2}
+    - target: {fileID: 1465821135764831937, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -7266433202184563604, guid: 8968f07c21f1a6f468ca0728493075e9, type: 2}
+    - target: {fileID: 1465821135764831937, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3617748085133624785, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
       propertyPath: m_Color.a
       value: 0.92156863
