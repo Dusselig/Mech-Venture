@@ -9,11 +9,12 @@ public class InGamePanelManager : MonoBehaviour
     [SerializeField] private GameObject inGameUIPanel;
     [SerializeField] private GameObject settingsPanel;
     
-    [SerializeField] private AudioSource sound;
+    private AudioSource _sound;
     //public static InGamePanelManager Instance { get; private set; }
 
     void Awake()
     {
+        _sound = GameObject.Find("UISound").GetComponent<AudioSource>();
         /*
         if (Instance == null)
         {
@@ -36,7 +37,7 @@ public class InGamePanelManager : MonoBehaviour
 
     public void SettingsPanel()
     {
-        sound.Play();
+        _sound.Play();
         if (settingsPanel.activeInHierarchy)
         {
             settingsPanel.SetActive(false);
@@ -66,12 +67,12 @@ public class InGamePanelManager : MonoBehaviour
     }
     public void MainMenu()
     {
-        sound.Play();
+        _sound.Play();
         SceneManager.LoadScene("MainMenu");
     }
     public void RestartLevel()
     {
-        sound.Play();
+        _sound.Play();
         if (SceneManager.GetActiveScene().buildIndex == 1)
         {
             Time.timeScale = 1f;

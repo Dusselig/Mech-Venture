@@ -451,7 +451,7 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: a0839b7cdca102946ba5e2589b652913, type: 2}
-  - {fileID: 2100000, guid: 48bf0d497a19d4a49b0b4b093869c76d, type: 2}
+  - {fileID: 2100000, guid: d1d27cd2aa64658498bf4d5fc76161f1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -854,9 +854,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   lightTimer: 4
-  lightOnMtl: {fileID: 5105779426046059506, guid: cd8e42d40ba0a9a458d17d62fa80203a, type: 3}
-  lightOffMtl: {fileID: 2100000, guid: 08f620b280902364c9f53cf4c11022ff, type: 2}
-  headMesh: {fileID: 5728057682387856231}
+  lightOnMtl: {fileID: 2100000, guid: 48bf0d497a19d4a49b0b4b093869c76d, type: 2}
+  lightOffMtl: {fileID: 2100000, guid: d1d27cd2aa64658498bf4d5fc76161f1, type: 2}
+  headMesh: {fileID: 2785986638304912309}
   enemyLightInRange: 0
 --- !u!1 &5409390737090931348
 GameObject:

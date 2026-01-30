@@ -34,14 +34,20 @@ public class UnDetectEnemy : MonoBehaviour
 
     private void ActivateLight()
     {
-        headMesh.material = lightOnMtl;
+        Material[] matArray = headMesh.materials;
+        matArray[1] = lightOnMtl;
+        headMesh.materials = matArray;
+        //headMesh.material = lightOnMtl;
         _lightFrameCheck = true;
         _lightTimeStamp = Time.timeSinceLevelLoad;
     }
 
     private void DeactivateLight()
     {
-        headMesh.material = lightOffMtl;
+        Material[] matArray = headMesh.materials;
+        matArray[1] = lightOffMtl;
+        headMesh.materials = matArray;
+        //headMesh.material = lightOffMtl;
         _lightFrameCheck = false;
     }
 }
