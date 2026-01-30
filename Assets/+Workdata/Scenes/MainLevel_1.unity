@@ -128102,6 +128102,10 @@ PrefabInstance:
       propertyPath: m_Color.a
       value: 0.5882353
       objectReference: {fileID: 0}
+    - target: {fileID: 1289829031263136865, guid: e461ad366ad1dec4cbf687799c7f430d, type: 3}
+      propertyPath: m_RaycastTarget
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1926155024099897442, guid: e461ad366ad1dec4cbf687799c7f430d, type: 3}
       propertyPath: m_fontAsset
       value: 
@@ -128189,6 +128193,10 @@ PrefabInstance:
     - target: {fileID: 4266991644417185494, guid: e461ad366ad1dec4cbf687799c7f430d, type: 3}
       propertyPath: m_Color.a
       value: 0.20392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 4266991644417185494, guid: e461ad366ad1dec4cbf687799c7f430d, type: 3}
+      propertyPath: m_RaycastTarget
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4773563089512915703, guid: e461ad366ad1dec4cbf687799c7f430d, type: 3}
       propertyPath: m_Value
