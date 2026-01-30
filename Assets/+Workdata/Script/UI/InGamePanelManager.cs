@@ -7,7 +7,6 @@ public class InGamePanelManager : MonoBehaviour
 {
     [SerializeField] private GameObject takedownPanel;
     [SerializeField] private GameObject inGameUIPanel;
-    
     [SerializeField] private GameObject settingsPanel;
 
     public static InGamePanelManager Instance { get; private set; }
@@ -21,7 +20,8 @@ public class InGamePanelManager : MonoBehaviour
         }
         else
         {
-            Destroy(gameObject);
+            Destroy(Instance.gameObject);
+            Instance = this;
         }
     }
     

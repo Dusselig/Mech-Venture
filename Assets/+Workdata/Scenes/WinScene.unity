@@ -50357,6 +50357,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   takedownPanel: {fileID: 1844896242}
   inGameUIPanel: {fileID: 1844896242}
+  settingsPanel: {fileID: 1844896242}
 --- !u!4 &1509884495
 Transform:
   m_ObjectHideFlags: 0
