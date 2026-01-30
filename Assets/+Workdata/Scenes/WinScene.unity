@@ -2652,6 +2652,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &84268996
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3541,6 +3542,68 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 109038583}
   m_Mesh: {fileID: -5293335269154574413, guid: 72c338d0a4df8cf4594ec891cc51273e, type: 3}
+--- !u!1001 &111739422
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 145.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 89.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5944622297157118750, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_Name
+      value: "\U0001F50AAudioManager"
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+--- !u!82 &111739423 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 2135234558515856564, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+  m_PrefabInstance: {fileID: 111739422}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &112322556
 GameObject:
   m_ObjectHideFlags: 0
@@ -3612,6 +3675,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &112322561
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3981,6 +4045,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &124118989
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4677,6 +4742,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &138904906
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6255,6 +6321,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &175019583
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8679,6 +8746,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &261800024
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11373,6 +11441,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &347286950
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13548,6 +13617,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &404875331
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14913,6 +14983,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &439287180
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15915,6 +15986,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &467094369
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16899,10 +16971,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8303225519300108894, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8303225519300108894, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8303225519300108894, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8303225519300108894, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
@@ -16910,7 +16986,15 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1509884494}
     - target: {fileID: 8303225519300108894, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 175019582}
+    - target: {fileID: 8303225519300108894, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8303225519300108894, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8303225519300108894, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
@@ -16918,11 +17002,23 @@ PrefabInstance:
       value: RestartLevel
       objectReference: {fileID: 0}
     - target: {fileID: 8303225519300108894, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: DisableInput
+      objectReference: {fileID: 0}
+    - target: {fileID: 8303225519300108894, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: InGamePanelManager, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8303225519300108894, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: PlayerInput, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8303225519300108894, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8303225519300108894, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -18907,6 +19003,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &522320408
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19342,6 +19439,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &542034063
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19625,6 +19723,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &549816885
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20775,6 +20874,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &590564038
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22855,6 +22955,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &652958846
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22994,6 +23095,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &653598522
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23133,6 +23235,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &653890762
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24089,6 +24192,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &674940389
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24652,6 +24756,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &699723581
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30766,6 +30871,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &900522003
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -33518,6 +33624,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1001086320
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34676,6 +34783,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1039093988
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35726,6 +35834,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1059213310
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -39960,6 +40069,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1170594670
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -49453,6 +49563,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1469231200
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -50358,6 +50469,7 @@ MonoBehaviour:
   takedownPanel: {fileID: 1844896242}
   inGameUIPanel: {fileID: 1844896242}
   settingsPanel: {fileID: 1844896242}
+  sound: {fileID: 111739423}
 --- !u!4 &1509884495
 Transform:
   m_ObjectHideFlags: 0
@@ -53172,6 +53284,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1607211014
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57095,6 +57208,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1722149410
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57234,6 +57348,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1724410300
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -58047,6 +58162,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1748739691
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -62090,6 +62206,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1882409590
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -62709,6 +62826,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1903900532
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -63035,6 +63153,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1927501325
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -63283,6 +63402,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1931751631
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -64339,6 +64459,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1954990299
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -65019,6 +65140,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1966422387
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -65831,6 +65953,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &1998466387
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -66221,6 +66344,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &2004081790
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69068,6 +69192,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &2062663169
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69207,6 +69332,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &2063739752
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -73241,6 +73367,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 630f68f902372c647b547acaba866fd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inGamePanelManager: {fileID: 1509884494}
 --- !u!114 &4388590651948055319
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -74166,3 +74293,4 @@ SceneRoots:
   - {fileID: 1640339927}
   - {fileID: 1509884495}
   - {fileID: 1844896243}
+  - {fileID: 111739422}

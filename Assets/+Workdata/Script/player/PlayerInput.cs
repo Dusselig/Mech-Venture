@@ -11,6 +11,8 @@ public class PlayerInput : MonoBehaviour
     private InputAction _settingsAction;
     private Vector2 _moveInput;
     
+    [SerializeField]private InGamePanelManager inGamePanelManager;
+    
     public Vector2 MoveInput => _moveInput;
     
     private void Awake()
@@ -19,11 +21,14 @@ public class PlayerInput : MonoBehaviour
         _moveAction = _inputActions.Player.Move;
         _interactAction = _inputActions.Player.Interact;
         _settingsAction = _inputActions.Player.Settings;
-    }
-    private void FixedUpdate()
-    {
         
+        OnEnable();
     }
+
+    private void Start()
+    {
+    }
+
     private void OnEnable()
     {
         EnableInput();
@@ -55,7 +60,12 @@ public class PlayerInput : MonoBehaviour
 
     private void SettingsInput(InputAction.CallbackContext context)
     {
-        InGamePanelManager.Instance.SettingsPanel();
+        inGamePanelManager.SettingsPanel();
+    }
+
+    private void OnDestroy()
+    {
+        OnDisable();
     }
 
     #region public

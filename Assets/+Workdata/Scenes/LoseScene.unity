@@ -151,6 +151,7 @@ MonoBehaviour:
   takedownPanel: {fileID: 1063964319}
   inGameUIPanel: {fileID: 1063964319}
   settingsPanel: {fileID: 1063964319}
+  sound: {fileID: 68157922}
 --- !u!4 &29956327
 Transform:
   m_ObjectHideFlags: 0
@@ -166,6 +167,80 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &68157921
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 905700598026415133, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: musicSlider.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 905700598026415133, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: soundSlider.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 905700598026415133, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: masterSlider.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 145.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 89.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4758260453037938764, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5944622297157118750, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+      propertyPath: m_Name
+      value: "\U0001F50AAudioManager"
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+--- !u!82 &68157922 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 2135234558515856564, guid: 32cf102bcbc4eff4d81e76eba39e50a2, type: 3}
+  m_PrefabInstance: {fileID: 68157921}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &75077928
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3195,3 +3270,4 @@ SceneRoots:
   - {fileID: 110695995}
   - {fileID: 29956327}
   - {fileID: 1063964320}
+  - {fileID: 68157921}
