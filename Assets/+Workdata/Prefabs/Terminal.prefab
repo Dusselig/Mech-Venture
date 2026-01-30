@@ -426,7 +426,6 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
-  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -524,8 +523,8 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: f6e1cd2d7ed2b754cad615b254fe8c56, type: 2}
-  - {fileID: 2100000, guid: 2e8f6e85ab2411745b0ca1bae8a4587e, type: 2}
+  - {fileID: 3096308886111104005, guid: 95947de959045cc44a4c5dd4db7244a8, type: 3}
+  - {fileID: -3508184576512454361, guid: 95947de959045cc44a4c5dd4db7244a8, type: 3}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
