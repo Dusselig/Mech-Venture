@@ -17109,11 +17109,11 @@ PrefabInstance:
     - target: {fileID: 1465821135764831937, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
       propertyPath: m_fontAsset
       value: 
-      objectReference: {fileID: 11400000, guid: 8968f07c21f1a6f468ca0728493075e9, type: 2}
+      objectReference: {fileID: 11400000, guid: b30e6e3f58f8aa54c8fb94ae49d59132, type: 2}
     - target: {fileID: 1465821135764831937, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
       propertyPath: m_sharedMaterial
       value: 
-      objectReference: {fileID: -7266433202184563604, guid: 8968f07c21f1a6f468ca0728493075e9, type: 2}
+      objectReference: {fileID: -1818716463029203487, guid: b30e6e3f58f8aa54c8fb94ae49d59132, type: 2}
     - target: {fileID: 1465821135764831937, guid: 5a068b138713769499acf2ebded7fa46, type: 3}
       propertyPath: m_hasFontAssetChanged
       value: 0
